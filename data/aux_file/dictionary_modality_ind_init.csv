@@ -1,0 +1,2839 @@
+var_name,label_init
+region,KOLDA
+region,DAKAR
+region,MATAM
+region,ZIGUINCHOR
+region,KAFFRINE
+region,DIOURBEL
+region,KEDOUGOU
+region,SAINT-LOUIS
+region,SEDHIOU
+region,TAMBACOUNDA
+region,KAOLACK
+region,THIES
+region,LOUGA
+region,FATICK
+departement,KOLDA
+departement,DAKAR
+departement,MATAM
+departement,BIGNONA
+departement,KAFFRINE
+departement,BAMBEY
+departement,KEDOUGOU
+departement,DAGANA
+departement,SEDHIOU
+departement,BAKEL
+departement,KAOLACK
+departement,MBOUR
+departement,KEBEMER
+departement,FATICK
+departement,VELINGARA
+departement,PIKINE
+departement,KANEL
+departement,OUSSOUYE
+departement,BIRKELANE
+departement,DIOURBEL
+departement,SALEMATA
+departement,PODOR
+departement,BOUNKILING
+departement,TAMBACOUNDA
+departement,NIORO
+departement,THIES
+departement,LINGUERE
+departement,FOUNDIOUGNE
+departement,MEDINA YORO FOULAH
+departement,RUFISQUE
+departement,RANEROU
+departement,ZIGUINCHOR
+departement,KOUNGHEUL
+departement,MBACKE
+departement,SARAYA
+departement,SAINT-LOUIS
+departement,GOUDOMP
+departement,GOUDIRY
+departement,GUINGUINEO
+departement,TIVAOUANE
+departement,LOUGA
+departement,GOSSAS
+departement,GUEDIAWAYE
+departement,MALEM HODDAR
+departement,KOUMPENTOUM
+departement,KEUR MASSAR
+commune,COM. KOLDA
+commune,COM .MATAM
+commune,COM. BIGNONA
+commune,COM. KAFFRINE
+commune,COM. BAMBEY
+commune,COM .KEDOUGOU
+commune,COM. DAGANA
+commune,COM. SEDHIOU
+commune,COM. BAKEL
+commune,COM. KAOLACK
+commune,COM. JOAL-FADIOUTH
+commune,COM. KEBEMER
+commune,COM. FATICK
+commune,COM. VELINGARA
+commune,COM. KANEL
+commune,COM. OUSSOUYE
+commune,COM .BIRKELANE
+commune,COM. DIOURBEL
+commune,COM. SALEMATA
+commune,COM. PODOR
+commune,COM. BOUNKILING
+commune,COM. TAMBACOUNDA
+commune,COM. NIORO
+commune,COM. KHOMBOLE
+commune,COM. LINGUERE
+commune,COM. FOUNDIOUGNE
+commune,COM. MEDINA YORO FOULAH
+commune,COM. BARGNY
+commune,COM. RANEROU
+commune,COM. ZIGUINCHOR
+commune,COM. KOUNGHEUL
+commune,COM. M’BACKE
+commune,COM. SARAYA
+commune,COM. SAINT-LOUIS
+commune,COM. GOUDOMP
+commune,COM. GOUDIRY
+commune,COM. GUINGUINEO
+commune,COM. MEKHE
+commune,COM. LOUGA
+commune,COM. GOSSAS
+commune,COM. MALEM HODDAR
+commune,COM. KOUMPENTOUM
+commune,COM. OUROSSOGUI
+commune,COM. THIONCK-ESSYL
+commune,COM. RICHARD TOLL
+commune,COM. MARSASSOUM
+commune,COM. KAHONE
+commune,COM. MBOUR
+commune,COM. DIOFFIOR
+commune,COM. NDIOUM
+commune,COM. POUT
+commune,COM. DAHRA
+commune,COM. SOKONE
+commune,COM. TIVAOUANE
+commune,COM. SENDOU
+commune,DIOULACOLON
+commune,AGNAM CIVOL
+commune,DJIBIDIONE
+commune,BOULEL
+commune,BABA GARAGE
+commune,BANDAFASSI
+commune,MBANE
+commune,DIENDE
+commune,GATHIARY
+commune,KEUR SOCE
+commune,FISSEL
+commune,DAROU MARNANE
+commune,DIAOULE
+commune,BONCONTO
+commune,BOKILADJI
+commune,DIEMBERING
+commune,KEUR MBOUCKI
+commune,DANKH SENE
+commune,DAKATELY
+commune,MADINA NDIATHBE
+commune,BOGHAL
+commune,KOUSSANAR
+commune,KAYEMOR
+commune,NOTTO
+commune,BARKEDJI
+commune,DJILOR
+commune,FAFACOUROU
+commune,COM. DIAMNIADIO
+commune,LOUGRE THIOLY
+commune,ADEANE
+commune,SALY ESCALE
+commune,DENDEYE GOUY GUI
+commune,MEDINA BAFFE
+commune,GANDON
+commune,DJIBANAR
+commune,BALA
+commune,MBADAKHOUNE
+commune,MEOUANE
+commune,COKI
+commune,COLOBANE
+commune,DAROU MINAME
+commune,BAMBA THIALENE
+commune,YEUMBEUL NORD
+commune,BAGADADJI
+commune,BOKIDIAWE
+commune,BALINGHORE
+commune,DIOKOUL BELBOUCK
+commune,GAWANE
+commune,DIMBOLI
+commune,DIAMA
+commune,BEMET-BIDJINI
+commune,BELE
+commune,LATMINGUE
+commune,NGUENIENE
+commune,BADEGNE OUOLOF
+commune,FIMELA
+commune,OUASSADOU
+commune,NDENDORY
+commune,MLOMP
+commune,MABO
+commune,NDOULO
+commune,DAR SALAM
+commune,BOKE DIALLOUBE
+commune,BONA
+commune,MAKACOLIBANTANG
+commune,GAINTE KAYE
+commune,NDIEYENE SIRAKH
+commune,DODJI
+commune,BASSOUL
+commune,NDORNA
+commune,BAMBYLOR
+commune,ENAMPORE
+commune,LOUR ESCALE
+commune,DALLA NGABOU
+commune,KHOSSANTO
+commune,KARANTABA
+commune,DOUGUE
+commune,GAGNICK
+commune,KOUL
+commune,GANDE
+commune,NDIENE LAGANE
+commune,DIANKE SOUF
+commune,KOUTHIA GUAYDI
+commune,KEUR MASSAR NORD
+commune,SARE BIDJI
+commune,COUBALAN
+commune,NDANGALMA
+commune,BAMBALI
+commune,BALLOU
+commune,DYA
+commune,MALICOUNDA
+commune,KANENE NDIOB
+commune,NGAYOKHEME
+commune,KANDIA
+commune,FANAYE
+commune,DIAROUME
+commune,DIALACOTO
+commune,KEUR MABA DIAKHOU
+commune,DIENDER
+commune,KAMB
+commune,KEUR SALOUM DIANE
+commune,DINGUIRAYE
+commune,GAINTHE PATHE
+commune,SADIO
+commune,NIAGHA
+commune,BANI ISRAEL
+commune,MBAYENE
+commune,KELE GUEYE
+commune,JAXAAY-PARCELLES
+commune,DJINACKY
+commune,DIARERE
+commune,DODEL
+commune,BOULAL
+commune,KOULOR
+commune,CHERIF LO
+commune,LEONA
+commune,GOREE
+commune,THIES NORD
+commune,RUFISQUE NORD
+commune,GOLF SUD
+commune,GRAND DAKAR
+commune,PIKINE OUEST
+commune,THIES EST
+commune,MEDINA GOUNASS
+commune,OUAKAM
+commune,THIAROYE SUR MER
+commune,GRAND YOFF
+commune,MEDINA EL HADJ
+commune,OREFONDE
+commune,OULAMPANE
+commune,GNIBY
+commune,TOMBORONCOTO
+commune,BOKHOL
+commune,SAKAR
+commune,MADINA FOULBE
+commune,NDIAFFATE
+commune,NDIAGANIAO
+commune,DAROU MOUSTY
+commune,MBELLACADIAO
+commune,LINKERING
+commune,ORKADIERE
+commune,SANTHIABA MANJACK
+commune,TOUBA MBELLA
+commune,GADE ESCALE
+commune,KEVOYE
+commune,DOUMGA LAO
+commune,TANKON
+commune,SINTHIOU MALEME
+commune,MEDINA SABAKH
+commune,TASSETE
+commune,GASSANE
+commune,DIOSSONG
+commune,BADION
+commune,COM. SEBIKOTANE
+commune,VELINGARA
+commune,BOUTOUPA CAMARACOUNDA
+commune,FASS THIEKENE
+commune,DAROU SALAM  TYP
+commune,BEMBOU
+commune,FASS NGOM
+commune,KAOUR
+commune,GOUMBAYEL
+commune,NDIAGO
+commune,TAIBA NDIAYE
+commune,PETE OUARACK
+commune,MBAR
+commune,NDIOUM NGAINTH
+commune,KAHENE
+commune,YEUMBEUL SUD
+commune,COUMBACARA
+commune,NABADJI CIVOL
+commune,DIEGOUNE
+commune,KATHIOTTE
+commune,LAMBAYE
+commune,FONGOLIMBI
+commune,NGNITH
+commune,SAN SAMBA
+commune,SINTHIOU FISSA
+commune,THIARE
+commune,SANDIARA
+commune,DIOKOUL DIAWRIGNE
+commune,LOUL SESSENE
+commune,PAROUMBA
+commune,WOURO SIDY
+commune,OUKOUT
+commune,NDIOGNICK
+commune,NGOHE
+commune,ETHIOLO
+commune,MBOLO BIRANE
+commune,DIACOUNDA
+commune,NDOGA BABACAR
+commune,PAOSKOTO
+commune,NGOUNDIANE
+commune,LABGAR
+commune,DIONEWAR
+commune,BIGNARABE
+commune,COM. SANGALKAM
+commune,NIASSIA
+commune,RIBOT ESCALE
+commune,MISSIRAH
+commune,MISSIRAH SIRIMANA
+commune,KOLIBANTANG
+commune,BOYNGUEL BAMBA
+commune,NGUELOU
+commune,MERINA DAKHAR
+commune,KEUR MOMAR SARR
+commune,OUADIOUR
+commune,SAGNA
+commune,KOUTHIABA WOLOF
+commune,MALIKA
+commune,THIETTY
+commune,NIAMONE
+commune,NDONDOL
+commune,DJIREDJI
+commune,GABOU
+commune,NDIEBEL
+commune,DIASS
+commune,LORO
+commune,NIAKHAR
+commune,SARE COLY SALLE
+commune,NDIAYENE PEINDAO
+commune,DIAMBATI
+commune,NDRAME ESCALE
+commune,FANDENE
+commune,MBOULA
+commune,KEUR SAMBA GUEYE
+commune,KEREWANE
+commune,MAKA YOP
+commune,TAÏF
+commune,SIMBANDI BRASSOU
+commune,BOUTOUCOUFARA
+commune,NGANDIOUF
+commune,MBEDIENE
+commune,KEUR MASSAR SUD
+commune,KAFOUNTINE
+commune,DIOUROUP
+commune,GAMADJI SARE
+commune,DEALY
+commune,SINTHIOU BOCAR ALI
+commune,MONT ROLLAND
+commune,NGUEUNE SARR
+commune,DAKAR-PLATEAU
+commune,RUFISQUE EST
+commune,SAM NOTAIRE
+commune,BISCUITERIE
+commune,PIKINE EST
+commune,THIES OUEST
+commune,NDIAREME LIMAMOULAYE
+commune,NGOR
+commune,TIVAOUANE-DIACKSAO
+commune,PATTE D’OIE
+commune,TANKANTO ESCALE
+commune,DABIA
+commune,SINDIAN
+commune,KAHI
+commune,KEUR SAMBA KANE
+commune,DINDEFELO
+commune,COM. GAE
+commune,DIANNAH BA
+commune,SADATOU
+commune,NDIEDIENG
+commune,MBADIANE
+commune,NDIOB
+commune,AOURE
+commune,DIAMAL
+commune,NDINDY
+commune,MERY
+commune,DJINANY
+commune,NGAYENE
+commune,THIARNY
+commune,DIAGANE BARKA
+commune,YENE
+commune,OUDALAYE
+commune,NIAGUIS
+commune,IDA MOURIDE
+commune,KAEL
+commune,NDIEBENE GANDIOLE
+commune,MANGAROUNGOU SANTO
+commune,KOAR
+commune,NGATHIE NAOUDE
+commune,DAROU KHOUDOSS
+commune,THIAMENE
+commune,KHELCOM
+commune,MERETO
+commune,MAMPATIM
+commune,OGO
+commune,KARTHIACK
+commune,MEDINATOUL SALAM 2
+commune,NGOGOM
+commune,RONKH
+commune,DJIBABOUYA
+commune,COM .KIDIRA
+commune,KEUR BAKA
+commune,SESSENE
+commune,KAB GAYE
+commune,PALMARIN FACAO
+commune,PAKOUR
+commune,COM. HAMADY HOUNARE
+commune,MBEULEUP
+commune,PATAR
+commune,OUBADJI
+commune,COM. GALOYA TOUCOULEUR
+commune,INOR
+commune,NIANI TOUCOULEUR
+commune,POROKHANE
+commune,THIENABA
+commune,OUARKHOH
+commune,DJIRNDA
+commune,BOUROUCO
+commune,TIVAOUANE PEULH-NIAGHA
+commune,NGHAYE
+commune,SABODALA
+commune,KOUSSAN
+commune,OUROUR
+commune,PEKESSE
+commune,NGUER MALAL
+commune,PATAR LIA
+commune,PASS KOTO
+commune,OUONCK
+commune,NGOYE
+commune,MOUDERY
+commune,THIOMBY
+commune,SINDIA
+commune,SAGATTA GUETH
+commune,NEMATABA
+commune,COM. NIANDANE
+commune,FAOUNE
+commune,NETTEBOULOU
+commune,WACK NGOUNA
+commune,KEUR MOUSSA
+commune,TESSEKRE FORAGE
+commune,NIORO ALASSANE TALL
+commune,NIAMING
+commune,MISSIRAH WADENE
+commune,BAGHERE
+commune,DIANKE MAKHA
+commune,NIAKHENE
+commune,NGUIDILE
+commune,KATABA 1
+commune,TATTAGUINE
+commune,GUEDE VILLAGE
+commune,SAGATTA DJOLOF
+commune,COM. KOTHIARY
+commune,NOTTO GOUYE DIAMA
+commune,SAKAL
+commune,MEDINA
+commune,RUFISQUE OUEST
+commune,HLM
+commune,PIKINE NORD
+commune,WAKHINANE NIMZATT
+commune,YOFF
+commune,DIAMAGUENE SICAP-MBAO
+commune,PARCELLES ASSAINIES
+commune,GUIRO YERO BOCAR
+commune,COM. NGUIDILOGNE
+commune,SUELLE
+commune,NINEFECHA
+commune,COM. NDOMBO SANDJIRY
+commune,KOUSSY
+commune,TOUMBOURA
+commune,NDOYENE
+commune,THIARE NDIALGUI
+commune,SINTHIANG KOUNDARA
+commune,COM. DEMBANCANE
+commune,KEUR NGALGOU
+commune,COM. AERE LAO
+commune,NDIAMALATHIEL
+commune,THIEL
+commune,MBAM
+commune,MADINA
+commune,COM. MPAL
+commune,SIMBADI BALANTE
+commune,KHELCOM-BIRAME
+commune,COM. MBORO
+commune,GUET ARDO
+commune,NDIOBENE SAMBA LAMO
+commune,NDAME
+commune,DIALAMBERE
+commune,MANGAGOULACK
+commune,DIAMAGADIO
+commune,REFANE
+commune,COM. ROSS-BETHIO
+commune,COM. NDOFFANE
+commune,COM. THIADIAYE
+commune,NDANDE
+commune,DJILASSE
+commune,COM. SINTHIOU BAMAMBE-BANADJI
+commune,SEGRE-GATTA
+commune,TOCKY GARE
+commune,COM. PETE
+commune,KANDION MANGANA
+commune,TAÏBA NIASSENE
+commune,TOUBA TOUL
+commune,KOULINTO
+commune,TOUBA FALL
+commune,SINTHIOU MAMADOU BOUBOU
+commune,DARA MBOSS
+commune,SYER
+commune,PAYAR
+commune,TENGHORI
+commune,THIAKAR
+commune,COM. DIAWARA
+commune,COM. GANDIAYE
+commune,COM. NGUEKHOKH
+commune,THIOLOM FALL
+commune,KANDIAYE
+commune,COM. MADINA WANDIFA
+commune,KEUR MANDONGO
+commune,COM. KAYAR
+commune,YANG YANG
+commune,TOUBACOUTA
+commune,COM. PATA
+commune,DIOUBOUDOU
+commune,KOMOTI
+commune,THILMAKHA
+commune,NIOMRE
+commune,COM. DIOULOULOU
+commune,COM. BODE LAO
+commune,THIAMENE PASSE
+commune,PIRE GOUREYE
+commune,GUEULE TAPEE-FASS-COLOBANE
+commune,HANN-BEL AIR
+commune,DALIFORT
+commune,MERMOZ-SACRE COEUR
+commune,THIAROYE GARE
+commune,CAMBERENE
+commune,COM. SALIKEGNE
+commune,COM. THILOGNE
+commune,OUDOUCAR
+commune,SAM YABAL
+commune,COM. DIAKHAO
+commune,COM. ODOBERE
+commune,TAIBA MOUTOUPHA
+commune,COM. GOLLERE
+commune,COM. NDIAMACOUTA
+commune,NIASSENE
+commune,NDIOUMANE
+commune,YARANG BALANTE
+commune,COM. FASS
+commune,COM. NDIAGNE
+commune,MEDINA CHERIF
+commune,COM. NGANDA
+commune,COM. ROSSO
+commune,THIEPPE
+commune,TOURE MBONDE
+commune,DABALY
+commune,TOUBA MOSQUEE
+commune,PANAL OUOLOF
+commune,COM. MALEM NIANI
+commune,COM. SIBASSOR
+commune,COM. NGAPAROU
+commune,NGOURANE OUOLOF
+commune,COM. DIAOUBE-KABENDOU
+commune,COM. KEUR MADIABEL
+commune,COM. MBEULEUKHE
+commune,COM. KARANG POSTE
+commune,COM. TANAFF
+commune,COM. DEMETTE
+commune,AFFE DJOLOF
+commune,PAMBAL
+commune,FANN-POINT E-AMITIE
+commune,SICAP LIBERTE
+commune,DJIDAH THIAROYE KAO
+commune,MBAO
+commune,COM. SARE YOBA DIEGA
+commune,SAMA KANTA PEULH
+commune,TOUBA MERINA
+commune,COM. OUAOUNDE
+commune,TOUBA LAPPE
+commune,COM. MBOUMBA
+commune,COM. PASSY
+commune,TOUBA MBOUL
+commune,COM. DIATTACOUNDA
+commune,COM. DABO
+commune,COM. GUEOUL
+commune,DAROU SALAM
+commune,COM. MBOSS
+commune,COM. POPENGUINE
+commune,COM. KOUNKANE
+commune,COM. GUEDE CHANTIER
+commune,DIEUPPEUL DERKLE
+commune,GUINAW RAIL NORD
+commune,COM. DIANAH MALARY
+commune,MBACKE CADIOR
+commune,COM. SEMME
+commune,COM. WALALDE
+commune,COM. SOUM
+commune,DAROU NAHIM
+commune,COM. SAMINE
+commune,COM. SALY PORTUDAL
+commune,GUINAW RAIL SUD
+commune,TAIBA TIECKENE
+commune,COM. SOMONE
+milieu,Urbain
+milieu,Rural
+type_menage,Ordinaire
+type_menage,Collectif
+type_collectif,Caserne
+type_collectif,Internat
+type_collectif,Couvent/Monastère
+type_collectif,Hôtel/Auberge/Motel/Résidence
+type_collectif,Etablissement pénitentiaire
+type_collectif,Structure d'encadrement des personnes handicapées
+type_collectif,Hôpitaux/Centres de santé/Clinique
+type_collectif,Daara Traditionnel
+type_collectif,Daara moderne
+type_collectif,Orphelinat
+type_collectif,Campus social universitaires
+type_collectif,Chantier temporaire
+type_collectif,Campements/Sites/Abris provisoires
+type_collectif,Campements touristiques
+type_collectif,Résidence diplomatique
+type_collectif,Résidence d'étudiants
+type_collectif,Autres à préciser
+lien_parente,Sans lien de parenté avec le CM
+lien_parente,Chef de ménage
+lien_parente,Epouse (ou époux) du CM
+lien_parente,Fils ou fille du CM
+lien_parente,Frère ou Soe?ur du CM
+lien_parente,Père ou Mère du CM
+lien_parente,Petit(e)s fils/fille
+lien_parente,Neveu/Nièce
+lien_parente,Oncle/Tante
+lien_parente,Belle fille/Beau-fils
+lien_parente,Autres parents du CM
+lien_parente,Domestique
+sexe,Masculin
+sexe,Féminin
+lieu_naiss,Au Sénégal
+lieu_naiss,A l'étranger
+region_naiss,Notappl
+region_naiss,KOLDA
+region_naiss,DAKAR
+region_naiss,MATAM
+region_naiss,ZIGUINCHOR
+region_naiss,KAFFRINE
+region_naiss,DIOURBEL
+region_naiss,KEDOUGOU
+region_naiss,SAINT-LOUIS
+region_naiss,SEDHIOU
+region_naiss,TAMBACOUNDA
+region_naiss,KAOLACK
+region_naiss,THIES
+region_naiss,LOUGA
+region_naiss,FATICK
+pays_naiss,notappl
+pays_naiss,Afghanistan
+pays_naiss,Afrique du Sud
+pays_naiss,Albanie
+pays_naiss,Algérie
+pays_naiss,Allemagne
+pays_naiss,Angola
+pays_naiss,Arabie Saoudite
+pays_naiss,Argentine
+pays_naiss,Arménie
+pays_naiss,Aruba
+pays_naiss,Belgique
+pays_naiss,Burkina Faso
+pays_naiss,Chypre
+pays_naiss,Cuba
+pays_naiss,Ethiopie
+pays_naiss,Guadeloupe
+pays_naiss,Hongrie
+pays_naiss,Islande
+pays_naiss,Asie du Sud
+pays_naiss,Belize
+pays_naiss,Burundi
+pays_naiss,Colombie
+pays_naiss,Danemark
+pays_naiss,Fidji
+pays_naiss,Guam
+pays_naiss,Ile Maurice
+pays_naiss,Israël
+pays_naiss,Australie
+pays_naiss,Bénin
+pays_naiss,Cambodge
+pays_naiss,Comores
+pays_naiss,Djibouti
+pays_naiss,Finlande
+pays_naiss,Guatemala
+pays_naiss,Iles Anglo-Normandes
+pays_naiss,Italie
+pays_naiss,Autriche
+pays_naiss,Bhoutan
+pays_naiss,Cameroun
+pays_naiss,Congo
+pays_naiss,Egypte
+pays_naiss,France
+pays_naiss,Guinée
+pays_naiss,Îles Salomon
+pays_naiss,Jamaïque
+pays_naiss,Azerbaïdjan
+pays_naiss,Bolivie
+pays_naiss,Canada
+pays_naiss,Corée du Nord
+pays_naiss,El Salvador
+pays_naiss,Gabon
+pays_naiss,Guinée équatoriale
+pays_naiss,Îles Vierges
+pays_naiss,Japon
+pays_naiss,Bahamas
+pays_naiss,Bosnie-Herzégovine
+pays_naiss,Cap-Vert
+pays_naiss,Corée du sud
+pays_naiss,Émirats arabes unis
+pays_naiss,Gambie
+pays_naiss,Guinée-Bissau
+pays_naiss,Inde
+pays_naiss,Jordanie
+pays_naiss,Bahreïn
+pays_naiss,Botswana
+pays_naiss,Caraïbes
+pays_naiss,Equateur
+pays_naiss,Géorgie
+pays_naiss,Guyane
+pays_naiss,Indonésie
+pays_naiss,Kazakhstan
+pays_naiss,Bangladesh
+pays_naiss,Brésil
+pays_naiss,Centrafrique
+pays_naiss,Costa Rica
+pays_naiss,Erythrée
+pays_naiss,Ghana
+pays_naiss,Guyane française
+pays_naiss,Irak
+pays_naiss,Kenya
+pays_naiss,Barbade
+pays_naiss,Brunéi Darussalam
+pays_naiss,Chili
+pays_naiss,Côte d'Ivoire
+pays_naiss,Espagne
+pays_naiss,Grèce
+pays_naiss,Haïti
+pays_naiss,Iran
+pays_naiss,Kirghizistan
+pays_naiss,Belarus
+pays_naiss,Bulgarie
+pays_naiss,Chine
+pays_naiss,Croatie
+pays_naiss,Estonie
+pays_naiss,Grenade
+pays_naiss,Honduras
+pays_naiss,Irlande
+pays_naiss,Koweït
+pays_naiss,La Namibie
+pays_naiss,Madagascar
+pays_naiss,Mélanésie
+pays_naiss,Niger
+pays_naiss,Papouasie-Nouvelle-Guinée
+pays_naiss,Portugal
+pays_naiss,Russie
+pays_naiss,Somalie
+pays_naiss,Tchad
+pays_naiss,U S A
+pays_naiss,La Slovénie
+pays_naiss,Malaisie
+pays_naiss,Mexique
+pays_naiss,Nigeria
+pays_naiss,Paraguay
+pays_naiss,Qatar
+pays_naiss,Rwanda
+pays_naiss,Soudan
+pays_naiss,Territoire palestinien occupé
+pays_naiss,Ukraine
+pays_naiss,Lesotho
+pays_naiss,Malawi
+pays_naiss,Micronésie
+pays_naiss,Norvège
+pays_naiss,Pays-Bas
+pays_naiss,R D lao
+pays_naiss,Sainte-Lucie
+pays_naiss,Sri Lanka
+pays_naiss,Thaïlande
+pays_naiss,Uruguay
+pays_naiss,Lettonie
+pays_naiss,Maldives
+pays_naiss,Nouvelle-Calédonie
+pays_naiss,Pays-Bas Antilles
+pays_naiss,République de Moldova
+pays_naiss,Saint-Vincent-et-les Grenadines
+pays_naiss,Suède
+pays_naiss,Timor-Leste
+pays_naiss,Vanuatu
+pays_naiss,Liban
+pays_naiss,Mali
+pays_naiss,Mongolie
+pays_naiss,Nouvelle-Zélande
+pays_naiss,Pérou
+pays_naiss,République démocratique du Congo
+pays_naiss,Samoa
+pays_naiss,Suisse
+pays_naiss,Togo
+pays_naiss,Venezuela
+pays_naiss,Libéria
+pays_naiss,Malte
+pays_naiss,Monténégro
+pays_naiss,Oman
+pays_naiss,Philippines
+pays_naiss,République dominicaine
+pays_naiss,Sao Tomé et Principe
+pays_naiss,Suriname
+pays_naiss,Tonga
+pays_naiss,Viet Nam
+pays_naiss,Libye
+pays_naiss,Maroc
+pays_naiss,Mozambique
+pays_naiss,Ouganda
+pays_naiss,Pologne
+pays_naiss,République tchèque
+pays_naiss,Serbie
+pays_naiss,Swaziland
+pays_naiss,Trinité-et-Tobago
+pays_naiss,Yémen
+pays_naiss,Lituanie
+pays_naiss,Martinique
+pays_naiss,Myanmar
+pays_naiss,Ouzbékistan
+pays_naiss,Polynésie
+pays_naiss,Réunion
+pays_naiss,Sierra Leone
+pays_naiss,Syrie
+pays_naiss,Tunisie
+pays_naiss,Zambie
+pays_naiss,Luxembourg
+pays_naiss,Mauritanie
+pays_naiss,Népal
+pays_naiss,Pakistan
+pays_naiss,Polynésie française
+pays_naiss,Roumanie
+pays_naiss,Singapour
+pays_naiss,Tadjikistan
+pays_naiss,Turkménistan
+pays_naiss,Zimbabwe
+pays_naiss,Macédoine
+pays_naiss,Mayotte
+pays_naiss,Nicaragua
+pays_naiss,Panama
+pays_naiss,Porto Rico
+pays_naiss,Royaume-Uni
+pays_naiss,Slovaquie
+pays_naiss,Tanzanie
+pays_naiss,Turquie
+sit_residence,Résident Présent
+sit_residence,Résident Absent
+sit_residence,Visiteur
+commune_5ans,KOLDA
+commune_5ans,COM .MATAM
+commune_5ans,BIGNONA
+commune_5ans,KAFFRINE
+commune_5ans,BAMBEY
+commune_5ans,COM .KEDOUGOU
+commune_5ans,DAGANA
+commune_5ans,SEDHIOU
+commune_5ans,BAKEL
+commune_5ans,KAOLACK
+commune_5ans,JOAL-FADIOUTH
+commune_5ans,KEBEMER
+commune_5ans,FATICK
+commune_5ans,VELINGARA
+commune_5ans,KANEL
+commune_5ans,OUSSOUYE
+commune_5ans,COM .BIRKELANE
+commune_5ans,DIOURBEL
+commune_5ans,SALEMATA
+commune_5ans,PODOR
+commune_5ans,BOUNKILING
+commune_5ans,TAMBACOUNDA
+commune_5ans,NIORO
+commune_5ans,KHOMBOLE
+commune_5ans,LINGUERE
+commune_5ans,FOUNDIOUGNE
+commune_5ans,MEDINA YORO FOULAH
+commune_5ans,BARGNY
+commune_5ans,RANEROU
+commune_5ans,ZIGUINCHOR
+commune_5ans,KOUNGHEUL
+commune_5ans,M’BACKE
+commune_5ans,SARAYA
+commune_5ans,SAINT-LOUIS
+commune_5ans,GOUDOMP
+commune_5ans,GOUDIRY
+commune_5ans,GUINGUINEO
+commune_5ans,MEKHE
+commune_5ans,LOUGA
+commune_5ans,GOSSAS
+commune_5ans,MALEM HODDAR
+commune_5ans,KOUMPENTOUM
+commune_5ans,OUROSSOGUI
+commune_5ans,THIONCK-ESSYL
+commune_5ans,RICHARD TOLL
+commune_5ans,MARSASSOUM
+commune_5ans,KAHONE
+commune_5ans,MBOUR
+commune_5ans,DIOFFIOR
+commune_5ans,NDIOUM
+commune_5ans,POUT
+commune_5ans,DAHRA
+commune_5ans,SOKONE
+commune_5ans,TIVAOUANE
+commune_5ans,SENDOU
+commune_5ans,DIOULACOLON
+commune_5ans,AGNAM CIVOL
+commune_5ans,DJIBIDIONE
+commune_5ans,BOULEL
+commune_5ans,BABA GARAGE
+commune_5ans,BANDAFASSI
+commune_5ans,MBANE
+commune_5ans,DIENDE
+commune_5ans,GATHIARY
+commune_5ans,KEUR SOCE
+commune_5ans,FISSEL
+commune_5ans,DAROU MARNANE
+commune_5ans,DIAOULE
+commune_5ans,BONCONTO
+commune_5ans,BOKILADJI
+commune_5ans,DIEMBERING
+commune_5ans,KEUR MBOUCKI
+commune_5ans,DANKH SENE
+commune_5ans,DAKATELY
+commune_5ans,MADINA NDIATHBE
+commune_5ans,BOGHAL
+commune_5ans,KOUSSANAR
+commune_5ans,KAYEMOR
+commune_5ans,NOTTO
+commune_5ans,BARKEDJI
+commune_5ans,DJILOR
+commune_5ans,FAFACOUROU
+commune_5ans,DIAMNIADIO
+commune_5ans,LOUGRE THIOLY
+commune_5ans,ADEANE
+commune_5ans,SALY ESCALE
+commune_5ans,DENDEYE GOUY GUI
+commune_5ans,MEDINA BAFFE
+commune_5ans,GANDON
+commune_5ans,DJIBANAR
+commune_5ans,BALA
+commune_5ans,MBADAKHOUNE
+commune_5ans,MEOUANE
+commune_5ans,COKI
+commune_5ans,COLOBANE (Gossas)
+commune_5ans,DAROU MINAME
+commune_5ans,BAMBA THIALENE
+commune_5ans,YEUMBEUL NORD
+commune_5ans,BAGADADJI
+commune_5ans,BOKIDIAWE
+commune_5ans,BALINGHORE
+commune_5ans,DIOKOUL BELBOUCK
+commune_5ans,GAWANE
+commune_5ans,DIMBOLI
+commune_5ans,DIAMA
+commune_5ans,BEMET-BIDJINI
+commune_5ans,BELE
+commune_5ans,LATMINGUE
+commune_5ans,NGUENIENE
+commune_5ans,BADEGNE OUOLOF
+commune_5ans,FIMELA
+commune_5ans,OUASSADOU
+commune_5ans,NDENDORY
+commune_5ans,MLOMP (Oussouye)
+commune_5ans,MABO
+commune_5ans,NDOULO
+commune_5ans,DAR SALAM
+commune_5ans,BOKE DIALLOUBE
+commune_5ans,BONA
+commune_5ans,MAKACOLIBANTANG
+commune_5ans,GAINTE KAYE
+commune_5ans,NDIEYENE SIRAKH
+commune_5ans,DODJI
+commune_5ans,BASSOUL
+commune_5ans,NDORNA
+commune_5ans,BAMBYLOR
+commune_5ans,ENAMPORE
+commune_5ans,LOUR ESCALE
+commune_5ans,DALLA NGABOU
+commune_5ans,KHOSSANTO
+commune_5ans,KARANTABA
+commune_5ans,DOUGUE
+commune_5ans,GAGNICK
+commune_5ans,KOUL
+commune_5ans,GANDE
+commune_5ans,NDIENE LAGANE
+commune_5ans,DIANKE SOUF
+commune_5ans,KOUTHIA GUAYDI
+commune_5ans,KEUR MASSAR NORD
+commune_5ans,SARE BIDJI
+commune_5ans,COUBALAN
+commune_5ans,NDANGALMA
+commune_5ans,BAMBALI
+commune_5ans,BALLOU
+commune_5ans,DYA
+commune_5ans,MALICOUNDA
+commune_5ans,KANENE NDIOB
+commune_5ans,NGAYOKHEME
+commune_5ans,KANDIA
+commune_5ans,FANAYE
+commune_5ans,DIAROUME
+commune_5ans,DIALACOTO
+commune_5ans,KEUR MABA DIAKHOU
+commune_5ans,DIENDER
+commune_5ans,KAMB
+commune_5ans,KEUR SALOUM DIANE
+commune_5ans,DINGUIRAYE
+commune_5ans,GAINTHE PATHE
+commune_5ans,SADIO
+commune_5ans,NIAGHA
+commune_5ans,BANI ISRAEL
+commune_5ans,MBAYENE
+commune_5ans,KELE GUEYE
+commune_5ans,JAXAAY-PARCELLES
+commune_5ans,DJINACKY
+commune_5ans,DIARERE
+commune_5ans,DODEL
+commune_5ans,BOULAL
+commune_5ans,KOULOR
+commune_5ans,CHERIF LO
+commune_5ans,LEONA
+commune_5ans,GOREE
+commune_5ans,THIES NORD
+commune_5ans,RUFISQUE NORD
+commune_5ans,GOLF SUD
+commune_5ans,GRAND DAKAR
+commune_5ans,PIKINE OUEST
+commune_5ans,THIES EST
+commune_5ans,MEDINA GOUNASS (Guédiawaye)
+commune_5ans,OUAKAM
+commune_5ans,THIAROYE SUR MER
+commune_5ans,GRAND YOFF
+commune_5ans,MEDINA EL HADJ
+commune_5ans,OREFONDE
+commune_5ans,OULAMPANE
+commune_5ans,GNIBY
+commune_5ans,TOMBORONCOTO
+commune_5ans,BOKHOL
+commune_5ans,SAKAR
+commune_5ans,MADINA FOULBE
+commune_5ans,NDIAFFATE
+commune_5ans,NDIAGANIAO
+commune_5ans,DAROU MOUSTY
+commune_5ans,MBELLACADIAO
+commune_5ans,LINKERING
+commune_5ans,ORKADIERE
+commune_5ans,SANTHIABA MANJACK
+commune_5ans,TOUBA MBELLA
+commune_5ans,GADE ESCALE
+commune_5ans,KEVOYE
+commune_5ans,DOUMGA LAO
+commune_5ans,TANKON
+commune_5ans,SINTHIOU MALEME
+commune_5ans,MEDINA SABAKH
+commune_5ans,TASSETE
+commune_5ans,GASSANE
+commune_5ans,DIOSSONG
+commune_5ans,BADION
+commune_5ans,SEBIKOTANE
+commune_5ans,BOUTOUPA CAMARACOUNDA
+commune_5ans,FASS THIEKENE
+commune_5ans,DAROU SALAM  TYP
+commune_5ans,BEMBOU
+commune_5ans,FASS NGOM
+commune_5ans,KAOUR
+commune_5ans,GOUMBAYEL
+commune_5ans,NDIAGO
+commune_5ans,TAIBA NDIAYE
+commune_5ans,PETE OUARACK
+commune_5ans,MBAR
+commune_5ans,NDIOUM NGAINTH
+commune_5ans,KAHENE
+commune_5ans,YEUMBEUL SUD
+commune_5ans,COUMBACARA
+commune_5ans,NABADJI CIVOL
+commune_5ans,DIEGOUNE
+commune_5ans,KATHIOTTE
+commune_5ans,LAMBAYE
+commune_5ans,FONGOLIMBI
+commune_5ans,NGNITH
+commune_5ans,SAN SAMBA
+commune_5ans,SINTHIOU FISSA
+commune_5ans,THIARE
+commune_5ans,SANDIARA
+commune_5ans,DIOKOUL DIAWRIGNE
+commune_5ans,LOUL SESSENE
+commune_5ans,PAROUMBA
+commune_5ans,WOURO SIDY
+commune_5ans,OUKOUT
+commune_5ans,NDIOGNICK
+commune_5ans,NGOHE
+commune_5ans,ETHIOLO
+commune_5ans,MBOLO BIRANE
+commune_5ans,DIACOUNDA
+commune_5ans,NDOGA BABACAR
+commune_5ans,PAOSKOTO
+commune_5ans,NGOUNDIANE
+commune_5ans,LABGAR
+commune_5ans,DIONEWAR
+commune_5ans,BIGNARABE
+commune_5ans,SANGALKAM
+commune_5ans,NIASSIA
+commune_5ans,RIBOT ESCALE
+commune_5ans,MISSIRAH (Mbacké)
+commune_5ans,MISSIRAH SIRIMANA
+commune_5ans,KOLIBANTANG
+commune_5ans,BOYNGUEL BAMBA
+commune_5ans,NGUELOU
+commune_5ans,MERINA DAKHAR
+commune_5ans,KEUR MOMAR SARR
+commune_5ans,OUADIOUR
+commune_5ans,SAGNA
+commune_5ans,KOUTHIABA WOLOF
+commune_5ans,MALIKA
+commune_5ans,THIETTY
+commune_5ans,NIAMONE
+commune_5ans,NDONDOL
+commune_5ans,DJIREDJI
+commune_5ans,GABOU
+commune_5ans,NDIEBEL
+commune_5ans,DIASS
+commune_5ans,LORO
+commune_5ans,NIAKHAR
+commune_5ans,SARE COLY SALLE
+commune_5ans,NDIAYENE PEINDAO
+commune_5ans,DIAMBATI
+commune_5ans,MISSIRAH (Tamba)
+commune_5ans,NDRAME ESCALE
+commune_5ans,FANDENE
+commune_5ans,MBOULA
+commune_5ans,KEUR SAMBA GUEYE
+commune_5ans,KEREWANE
+commune_5ans,MAKA YOP
+commune_5ans,TAÏF
+commune_5ans,SIMBANDI BRASSOU
+commune_5ans,BOUTOUCOUFARA
+commune_5ans,NGANDIOUF
+commune_5ans,MBEDIENE
+commune_5ans,KEUR MASSAR SUD
+commune_5ans,KAFOUNTINE
+commune_5ans,DIOUROUP
+commune_5ans,GAMADJI SARE
+commune_5ans,DEALY
+commune_5ans,SINTHIOU BOCAR ALI
+commune_5ans,MONT ROLLAND
+commune_5ans,NGUEUNE SARR
+commune_5ans,DAKAR-PLATEAU
+commune_5ans,RUFISQUE EST
+commune_5ans,SAM NOTAIRE
+commune_5ans,BISCUITERIE
+commune_5ans,PIKINE EST
+commune_5ans,THIES OUEST
+commune_5ans,NDIAREME LIMAMOULAYE
+commune_5ans,NGOR
+commune_5ans,TIVAOUANE-DIACKSAO
+commune_5ans,PATTE D’OIE
+commune_5ans,TANKANTO ESCALE
+commune_5ans,DABIA
+commune_5ans,SINDIAN
+commune_5ans,KAHI
+commune_5ans,KEUR SAMBA KANE
+commune_5ans,DINDEFELO
+commune_5ans,GAE
+commune_5ans,DIANNAH BA
+commune_5ans,SADATOU
+commune_5ans,NDIEDIENG
+commune_5ans,MBADIANE
+commune_5ans,NDIOB
+commune_5ans,MEDINA GOUNASS (Vélingara)
+commune_5ans,AOURE
+commune_5ans,DIAMAL
+commune_5ans,NDINDY
+commune_5ans,MERY
+commune_5ans,DJINANY
+commune_5ans,NGAYENE
+commune_5ans,THIARNY
+commune_5ans,DIAGANE BARKA
+commune_5ans,YENE
+commune_5ans,OUDALAYE
+commune_5ans,NIAGUIS
+commune_5ans,IDA MOURIDE
+commune_5ans,KAEL
+commune_5ans,NDIEBENE GANDIOLE
+commune_5ans,MANGAROUNGOU SANTO
+commune_5ans,KOAR
+commune_5ans,NGATHIE NAOUDE
+commune_5ans,DAROU KHOUDOSS
+commune_5ans,THIAMENE
+commune_5ans,KHELCOM
+commune_5ans,MERETO
+commune_5ans,MAMPATIM
+commune_5ans,OGO
+commune_5ans,KARTHIACK
+commune_5ans,MEDINATOUL SALAM 2
+commune_5ans,NGOGOM
+commune_5ans,RONKH
+commune_5ans,DJIBABOUYA
+commune_5ans,COM .KIDIRA
+commune_5ans,KEUR BAKA
+commune_5ans,SESSENE
+commune_5ans,KAB GAYE
+commune_5ans,PALMARIN FACAO
+commune_5ans,PAKOUR
+commune_5ans,HAMADY HOUNARE
+commune_5ans,MBEULEUP
+commune_5ans,PATAR
+commune_5ans,OUBADJI
+commune_5ans,GALOYA TOUCOULEUR
+commune_5ans,INOR
+commune_5ans,NIANI TOUCOULEUR
+commune_5ans,POROKHANE
+commune_5ans,THIENABA
+commune_5ans,OUARKHOH
+commune_5ans,DJIRNDA
+commune_5ans,BOUROUCO
+commune_5ans,TIVAOUANE PEULH-NIAGHA
+commune_5ans,NGHAYE
+commune_5ans,SABODALA
+commune_5ans,KOUSSAN
+commune_5ans,OUROUR
+commune_5ans,PEKESSE
+commune_5ans,NGUER MALAL
+commune_5ans,PATAR LIA
+commune_5ans,PASS KOTO
+commune_5ans,OUONCK
+commune_5ans,NGOYE
+commune_5ans,MOUDERY
+commune_5ans,THIOMBY
+commune_5ans,SINDIA
+commune_5ans,SAGATTA GUETH
+commune_5ans,NEMATABA
+commune_5ans,NIANDANE
+commune_5ans,FAOUNE
+commune_5ans,NETTEBOULOU
+commune_5ans,WACK NGOUNA
+commune_5ans,KEUR MOUSSA
+commune_5ans,TESSEKRE FORAGE
+commune_5ans,NIORO ALASSANE TALL
+commune_5ans,NIAMING
+commune_5ans,MISSIRAH WADENE
+commune_5ans,BAGHERE
+commune_5ans,DIANKE MAKHA
+commune_5ans,NIAKHENE
+commune_5ans,NGUIDILE
+commune_5ans,KATABA 1
+commune_5ans,TATTAGUINE
+commune_5ans,GUEDE VILLAGE
+commune_5ans,SAGATTA DJOLOF
+commune_5ans,KOTHIARY
+commune_5ans,NOTTO GOUYE DIAMA
+commune_5ans,SAKAL
+commune_5ans,MEDINA
+commune_5ans,RUFISQUE OUEST
+commune_5ans,HLM
+commune_5ans,PIKINE NORD
+commune_5ans,WAKHINANE NIMZATT
+commune_5ans,YOFF
+commune_5ans,DIAMAGUENE SICAP-MBAO
+commune_5ans,PARCELLES ASSAINIES
+commune_5ans,GUIRO YERO BOCAR
+commune_5ans,NGUIDILOGNE
+commune_5ans,SUELLE
+commune_5ans,NINEFECHA
+commune_5ans,NDOMBO SANDJIRY
+commune_5ans,KOUSSY
+commune_5ans,TOUMBOURA
+commune_5ans,NDOYENE
+commune_5ans,THIARE NDIALGUI
+commune_5ans,SINTHIANG KOUNDARA
+commune_5ans,DEMBANCANE
+commune_5ans,KEUR NGALGOU
+commune_5ans,AERE LAO
+commune_5ans,NDIAMALATHIEL
+commune_5ans,THIEL
+commune_5ans,MBAM
+commune_5ans,MADINA
+commune_5ans,MPAL
+commune_5ans,SIMBADI BALANTE
+commune_5ans,KHELCOM-BIRAME
+commune_5ans,MBORO
+commune_5ans,GUET ARDO
+commune_5ans,NDIOBENE SAMBA LAMO
+commune_5ans,NDAME
+commune_5ans,DIALAMBERE
+commune_5ans,MANGAGOULACK
+commune_5ans,DIAMAGADIO
+commune_5ans,REFANE
+commune_5ans,ROSS-BETHIO
+commune_5ans,NDOFFANE
+commune_5ans,THIADIAYE
+commune_5ans,NDANDE
+commune_5ans,DJILASSE
+commune_5ans,SINTHIOU BAMAMBE-BANADJI
+commune_5ans,SEGRE-GATTA
+commune_5ans,TOCKY GARE
+commune_5ans,PETE
+commune_5ans,KANDION MANGANA
+commune_5ans,TAÏBA NIASSENE
+commune_5ans,TOUBA TOUL
+commune_5ans,KOULINTO
+commune_5ans,TOUBA FALL
+commune_5ans,SINTHIOU MAMADOU BOUBOU
+commune_5ans,DARA MBOSS
+commune_5ans,SYER
+commune_5ans,PAYAR
+commune_5ans,TENGHORI
+commune_5ans,THIAKAR
+commune_5ans,DIAWARA
+commune_5ans,GANDIAYE
+commune_5ans,NGUEKHOKH
+commune_5ans,THIOLOM FALL
+commune_5ans,KANDIAYE
+commune_5ans,MADINA WANDIFA
+commune_5ans,KEUR MANDONGO
+commune_5ans,KAYAR
+commune_5ans,YANG YANG
+commune_5ans,TOUBACOUTA
+commune_5ans,PATA
+commune_5ans,DIOUBOUDOU
+commune_5ans,KOMOTI
+commune_5ans,THILMAKHA
+commune_5ans,NIOMRE
+commune_5ans,DIOULOULOU
+commune_5ans,BODE LAO
+commune_5ans,THIAMENE PASSE
+commune_5ans,PIRE GOUREYE
+commune_5ans,GUEULE TAPEE-FASS-COLOBANE (DAKAR)
+commune_5ans,HANN-BEL AIR
+commune_5ans,DALIFORT
+commune_5ans,MERMOZ-SACRE COEUR
+commune_5ans,THIAROYE GARE
+commune_5ans,CAMBERENE
+commune_5ans,SALIKEGNE
+commune_5ans,THILOGNE
+commune_5ans,OUDOUCAR
+commune_5ans,SAM YABAL
+commune_5ans,DIAKHAO
+commune_5ans,ODOBERE
+commune_5ans,TAIBA MOUTOUPHA
+commune_5ans,GOLLERE
+commune_5ans,NDIAMACOUTA
+commune_5ans,NIASSENE
+commune_5ans,NDIOUMANE
+commune_5ans,YARANG BALANTE
+commune_5ans,FASS
+commune_5ans,NDIAGNE
+commune_5ans,MEDINA CHERIF
+commune_5ans,MLOMP (Bignona)
+commune_5ans,NGANDA
+commune_5ans,ROSSO
+commune_5ans,THIEPPE
+commune_5ans,TOURE MBONDE
+commune_5ans,DABALY
+commune_5ans,TOUBA MOSQUEE
+commune_5ans,PANAL OUOLOF
+commune_5ans,MALEM NIANI
+commune_5ans,SIBASSOR
+commune_5ans,NGAPAROU
+commune_5ans,NGOURANE OUOLOF
+commune_5ans,DIAOUBE-KABENDOU
+commune_5ans,KEUR MADIABEL
+commune_5ans,MBEULEUKHE
+commune_5ans,KARANG POSTE
+commune_5ans,TANAFF
+commune_5ans,DEMETTE
+commune_5ans,AFFE DJOLOF
+commune_5ans,PAMBAL
+commune_5ans,FANN-POINT E-AMITIE
+commune_5ans,SICAP LIBERTE
+commune_5ans,DJIDAH THIAROYE KAO
+commune_5ans,MBAO
+commune_5ans,SARE YOBA DIEGA
+commune_5ans,SAMA KANTA PEULH
+commune_5ans,TOUBA MERINA
+commune_5ans,OUAOUNDE
+commune_5ans,TOUBA LAPPE
+commune_5ans,MBOUMBA
+commune_5ans,PASSY
+commune_5ans,TOUBA MBOUL
+commune_5ans,DIATTACOUNDA
+commune_5ans,DABO
+commune_5ans,GUEOUL
+commune_5ans,DAROU SALAM
+commune_5ans,MBOSS
+commune_5ans,POPENGUINE
+commune_5ans,KOUNKANE
+commune_5ans,GUEDE CHANTIER
+commune_5ans,DIEUPPEUL DERKLE
+commune_5ans,GUINAW RAIL NORD
+commune_5ans,DIANAH MALARY
+commune_5ans,MBACKE CADIOR
+commune_5ans,SEMME
+commune_5ans,WALALDE
+commune_5ans,SOUM
+commune_5ans,DAROU NAHIM
+commune_5ans,SAMINE
+commune_5ans,SALY PORTUDAL
+commune_5ans,GUINAW RAIL SUD
+commune_5ans,TAIBA TIECKENE
+commune_5ans,SOMONE
+commune_5ans,A l'étranger
+commune_5ans,Ne sait pas
+dep_5ans,KOLDA
+dep_5ans,DAKAR
+dep_5ans,MATAM
+dep_5ans,BIGNONA
+dep_5ans,KAFFRINE
+dep_5ans,BAMBEY
+dep_5ans,KEDOUGOU
+dep_5ans,DAGANA
+dep_5ans,SEDHIOU
+dep_5ans,BAKEL
+dep_5ans,KAOLACK
+dep_5ans,MBOUR
+dep_5ans,KEBEMER
+dep_5ans,FATICK
+dep_5ans,VELINGARA
+dep_5ans,PIKINE
+dep_5ans,KANEL
+dep_5ans,OUSSOUYE
+dep_5ans,BIRKELANE
+dep_5ans,DIOURBEL
+dep_5ans,SALEMATA
+dep_5ans,PODOR
+dep_5ans,BOUNKILING
+dep_5ans,TAMBACOUNDA
+dep_5ans,NIORO
+dep_5ans,THIES
+dep_5ans,LINGUERE
+dep_5ans,FOUNDIOUGNE
+dep_5ans,MEDINA YORO FOULAH
+dep_5ans,RUFISQUE
+dep_5ans,RANEROU
+dep_5ans,ZIGUINCHOR
+dep_5ans,KOUNGHEUL
+dep_5ans,MBACKE
+dep_5ans,SARAYA
+dep_5ans,SAINT-LOUIS
+dep_5ans,GOUDOMP
+dep_5ans,GOUDIRY
+dep_5ans,GUINGUINEO
+dep_5ans,TIVAOUANE
+dep_5ans,LOUGA
+dep_5ans,GOSSAS
+dep_5ans,GUEDIAWAYE
+dep_5ans,MALEM HODDAR
+dep_5ans,KOUMPENTOUM
+dep_5ans,KEUR MASSAR
+dep_5ans,Ne sait pas
+region_5ans,KOLDA
+region_5ans,DAKAR
+region_5ans,MATAM
+region_5ans,ZIGUINCHOR
+region_5ans,KAFFRINE
+region_5ans,DIOURBEL
+region_5ans,KEDOUGOU
+region_5ans,SAINT-LOUIS
+region_5ans,SEDHIOU
+region_5ans,TAMBACOUNDA
+region_5ans,KAOLACK
+region_5ans,THIES
+region_5ans,LOUGA
+region_5ans,FATICK
+pays_5ans,Afghanistan
+pays_5ans,Afrique du Sud
+pays_5ans,Albanie
+pays_5ans,Algérie
+pays_5ans,Allemagne
+pays_5ans,Angola
+pays_5ans,Arabie Saoudite
+pays_5ans,Argentine
+pays_5ans,Arménie
+pays_5ans,Aruba
+pays_5ans,Belgique
+pays_5ans,Burkina Faso
+pays_5ans,Chypre
+pays_5ans,Cuba
+pays_5ans,Ethiopie
+pays_5ans,Guadeloupe
+pays_5ans,Hongrie
+pays_5ans,Islande
+pays_5ans,Asie du Sud
+pays_5ans,Belize
+pays_5ans,Burundi
+pays_5ans,Colombie
+pays_5ans,Danemark
+pays_5ans,Fidji
+pays_5ans,Guam
+pays_5ans,Ile Maurice
+pays_5ans,Israël
+pays_5ans,Australie
+pays_5ans,Bénin
+pays_5ans,Cambodge
+pays_5ans,Comores
+pays_5ans,Djibouti
+pays_5ans,Finlande
+pays_5ans,Guatemala
+pays_5ans,Iles Anglo-Normandes
+pays_5ans,Italie
+pays_5ans,Autriche
+pays_5ans,Bhoutan
+pays_5ans,Cameroun
+pays_5ans,Congo
+pays_5ans,Egypte
+pays_5ans,France
+pays_5ans,Guinée
+pays_5ans,Îles Salomon
+pays_5ans,Jamaïque
+pays_5ans,Azerbaïdjan
+pays_5ans,Bolivie
+pays_5ans,Canada
+pays_5ans,Corée du Nord
+pays_5ans,El Salvador
+pays_5ans,Gabon
+pays_5ans,Guinée équatoriale
+pays_5ans,Îles Vierges
+pays_5ans,Japon
+pays_5ans,Bahamas
+pays_5ans,Bosnie-Herzégovine
+pays_5ans,Cap-Vert
+pays_5ans,Corée du sud
+pays_5ans,Émirats arabes unis
+pays_5ans,Gambie
+pays_5ans,Guinée-Bissau
+pays_5ans,Inde
+pays_5ans,Jordanie
+pays_5ans,Bahreïn
+pays_5ans,Botswana
+pays_5ans,Caraïbes
+pays_5ans,Equateur
+pays_5ans,Géorgie
+pays_5ans,Guyane
+pays_5ans,Indonésie
+pays_5ans,Kazakhstan
+pays_5ans,Bangladesh
+pays_5ans,Brésil
+pays_5ans,Centrafrique
+pays_5ans,Costa Rica
+pays_5ans,Erythrée
+pays_5ans,Ghana
+pays_5ans,Guyane française
+pays_5ans,Irak
+pays_5ans,Kenya
+pays_5ans,Barbade
+pays_5ans,Brunéi Darussalam
+pays_5ans,Chili
+pays_5ans,Côte d'Ivoire
+pays_5ans,Espagne
+pays_5ans,Grèce
+pays_5ans,Haïti
+pays_5ans,Iran
+pays_5ans,Kirghizistan
+pays_5ans,Belarus
+pays_5ans,Bulgarie
+pays_5ans,Chine
+pays_5ans,Croatie
+pays_5ans,Estonie
+pays_5ans,Grenade
+pays_5ans,Honduras
+pays_5ans,Irlande
+pays_5ans,Koweït
+pays_5ans,La Namibie
+pays_5ans,Madagascar
+pays_5ans,Mélanésie
+pays_5ans,Niger
+pays_5ans,Papouasie-Nouvelle-Guinée
+pays_5ans,Portugal
+pays_5ans,Russie
+pays_5ans,Somalie
+pays_5ans,Tchad
+pays_5ans,U S A
+pays_5ans,La Slovénie
+pays_5ans,Malaisie
+pays_5ans,Mexique
+pays_5ans,Nigeria
+pays_5ans,Paraguay
+pays_5ans,Qatar
+pays_5ans,Rwanda
+pays_5ans,Soudan
+pays_5ans,Territoire palestinien occupé
+pays_5ans,Ukraine
+pays_5ans,Lesotho
+pays_5ans,Malawi
+pays_5ans,Micronésie
+pays_5ans,Norvège
+pays_5ans,Pays-Bas
+pays_5ans,R D lao
+pays_5ans,Sainte-Lucie
+pays_5ans,Sri Lanka
+pays_5ans,Thaïlande
+pays_5ans,Uruguay
+pays_5ans,Lettonie
+pays_5ans,Maldives
+pays_5ans,Nouvelle-Calédonie
+pays_5ans,Pays-Bas Antilles
+pays_5ans,République de Moldova
+pays_5ans,Saint-Vincent-et-les Grenadines
+pays_5ans,Suède
+pays_5ans,Timor-Leste
+pays_5ans,Vanuatu
+pays_5ans,Liban
+pays_5ans,Mali
+pays_5ans,Mongolie
+pays_5ans,Nouvelle-Zélande
+pays_5ans,Pérou
+pays_5ans,République démocratique du Congo
+pays_5ans,Samoa
+pays_5ans,Suisse
+pays_5ans,Togo
+pays_5ans,Venezuela
+pays_5ans,Libéria
+pays_5ans,Malte
+pays_5ans,Monténégro
+pays_5ans,Oman
+pays_5ans,Philippines
+pays_5ans,République dominicaine
+pays_5ans,Sao Tomé et Principe
+pays_5ans,Suriname
+pays_5ans,Tonga
+pays_5ans,Viet Nam
+pays_5ans,Libye
+pays_5ans,Maroc
+pays_5ans,Mozambique
+pays_5ans,Ouganda
+pays_5ans,Pologne
+pays_5ans,République tchèque
+pays_5ans,Serbie
+pays_5ans,Swaziland
+pays_5ans,Trinité-et-Tobago
+pays_5ans,Yémen
+pays_5ans,Lituanie
+pays_5ans,Martinique
+pays_5ans,Myanmar
+pays_5ans,Ouzbékistan
+pays_5ans,Polynésie
+pays_5ans,Réunion
+pays_5ans,Sierra Leone
+pays_5ans,Syrie
+pays_5ans,Tunisie
+pays_5ans,Zambie
+pays_5ans,Luxembourg
+pays_5ans,Mauritanie
+pays_5ans,Népal
+pays_5ans,Pakistan
+pays_5ans,Polynésie française
+pays_5ans,Roumanie
+pays_5ans,Singapour
+pays_5ans,Tadjikistan
+pays_5ans,Turkménistan
+pays_5ans,Zimbabwe
+pays_5ans,Macédoine
+pays_5ans,Mayotte
+pays_5ans,Nicaragua
+pays_5ans,Panama
+pays_5ans,Porto Rico
+pays_5ans,Royaume-Uni
+pays_5ans,Slovaquie
+pays_5ans,Tanzanie
+pays_5ans,Turquie
+motif_depl,si le changement de résidence est dû à des conflits armés (guerres)
+motif_depl,si le changement de résidence est dû à une situation d?'inondation ou de sinistre
+motif_depl,si les raisons sont purement professionnelles
+motif_depl,si le chagement lié à la recherche d'emploi
+motif_depl,si le changement de résidence a pour fondement les études ou un quelconque apprentissage
+motif_depl,si le changement de résidence est dû à des raisons familiales
+motif_depl,si le changement de résidence est lié à des questions de santé
+motif_depl,si le changement de résidence est lié à des raisons religieuses ou sociales
+motif_depl,si le changement de résidence trouve son explication dans une raison autre que celles précitées ci haut
+commune_1an,KOLDA
+commune_1an,COM .MATAM
+commune_1an,BIGNONA
+commune_1an,KAFFRINE
+commune_1an,BAMBEY
+commune_1an,COM .KEDOUGOU
+commune_1an,DAGANA
+commune_1an,SEDHIOU
+commune_1an,BAKEL
+commune_1an,KAOLACK
+commune_1an,JOAL-FADIOUTH
+commune_1an,KEBEMER
+commune_1an,FATICK
+commune_1an,VELINGARA
+commune_1an,KANEL
+commune_1an,OUSSOUYE
+commune_1an,COM .BIRKELANE
+commune_1an,DIOURBEL
+commune_1an,SALEMATA
+commune_1an,PODOR
+commune_1an,BOUNKILING
+commune_1an,TAMBACOUNDA
+commune_1an,NIORO
+commune_1an,KHOMBOLE
+commune_1an,LINGUERE
+commune_1an,FOUNDIOUGNE
+commune_1an,MEDINA YORO FOULAH
+commune_1an,BARGNY
+commune_1an,RANEROU
+commune_1an,ZIGUINCHOR
+commune_1an,KOUNGHEUL
+commune_1an,M’BACKE
+commune_1an,SARAYA
+commune_1an,SAINT-LOUIS
+commune_1an,GOUDOMP
+commune_1an,GOUDIRY
+commune_1an,GUINGUINEO
+commune_1an,MEKHE
+commune_1an,LOUGA
+commune_1an,GOSSAS
+commune_1an,MALEM HODDAR
+commune_1an,KOUMPENTOUM
+commune_1an,OUROSSOGUI
+commune_1an,THIONCK-ESSYL
+commune_1an,RICHARD TOLL
+commune_1an,MARSASSOUM
+commune_1an,KAHONE
+commune_1an,MBOUR
+commune_1an,DIOFFIOR
+commune_1an,NDIOUM
+commune_1an,POUT
+commune_1an,DAHRA
+commune_1an,SOKONE
+commune_1an,TIVAOUANE
+commune_1an,SENDOU
+commune_1an,DIOULACOLON
+commune_1an,AGNAM CIVOL
+commune_1an,DJIBIDIONE
+commune_1an,BOULEL
+commune_1an,BABA GARAGE
+commune_1an,BANDAFASSI
+commune_1an,MBANE
+commune_1an,DIENDE
+commune_1an,GATHIARY
+commune_1an,KEUR SOCE
+commune_1an,FISSEL
+commune_1an,DAROU MARNANE
+commune_1an,DIAOULE
+commune_1an,BONCONTO
+commune_1an,BOKILADJI
+commune_1an,DIEMBERING
+commune_1an,KEUR MBOUCKI
+commune_1an,DANKH SENE
+commune_1an,DAKATELY
+commune_1an,MADINA NDIATHBE
+commune_1an,BOGHAL
+commune_1an,KOUSSANAR
+commune_1an,KAYEMOR
+commune_1an,NOTTO
+commune_1an,BARKEDJI
+commune_1an,DJILOR
+commune_1an,FAFACOUROU
+commune_1an,DIAMNIADIO
+commune_1an,LOUGRE THIOLY
+commune_1an,ADEANE
+commune_1an,SALY ESCALE
+commune_1an,DENDEYE GOUY GUI
+commune_1an,MEDINA BAFFE
+commune_1an,GANDON
+commune_1an,DJIBANAR
+commune_1an,BALA
+commune_1an,MBADAKHOUNE
+commune_1an,MEOUANE
+commune_1an,COKI
+commune_1an,COLOBANE (Gossas)
+commune_1an,DAROU MINAME
+commune_1an,BAMBA THIALENE
+commune_1an,YEUMBEUL NORD
+commune_1an,BAGADADJI
+commune_1an,BOKIDIAWE
+commune_1an,BALINGHORE
+commune_1an,DIOKOUL BELBOUCK
+commune_1an,GAWANE
+commune_1an,DIMBOLI
+commune_1an,DIAMA
+commune_1an,BEMET-BIDJINI
+commune_1an,BELE
+commune_1an,LATMINGUE
+commune_1an,NGUENIENE
+commune_1an,BADEGNE OUOLOF
+commune_1an,FIMELA
+commune_1an,OUASSADOU
+commune_1an,NDENDORY
+commune_1an,MLOMP (Oussouye)
+commune_1an,MABO
+commune_1an,NDOULO
+commune_1an,DAR SALAM
+commune_1an,BOKE DIALLOUBE
+commune_1an,BONA
+commune_1an,MAKACOLIBANTANG
+commune_1an,GAINTE KAYE
+commune_1an,NDIEYENE SIRAKH
+commune_1an,DODJI
+commune_1an,BASSOUL
+commune_1an,NDORNA
+commune_1an,BAMBYLOR
+commune_1an,ENAMPORE
+commune_1an,LOUR ESCALE
+commune_1an,DALLA NGABOU
+commune_1an,KHOSSANTO
+commune_1an,KARANTABA
+commune_1an,DOUGUE
+commune_1an,GAGNICK
+commune_1an,KOUL
+commune_1an,GANDE
+commune_1an,NDIENE LAGANE
+commune_1an,DIANKE SOUF
+commune_1an,KOUTHIA GUAYDI
+commune_1an,KEUR MASSAR NORD
+commune_1an,SARE BIDJI
+commune_1an,COUBALAN
+commune_1an,NDANGALMA
+commune_1an,BAMBALI
+commune_1an,BALLOU
+commune_1an,DYA
+commune_1an,MALICOUNDA
+commune_1an,KANENE NDIOB
+commune_1an,NGAYOKHEME
+commune_1an,KANDIA
+commune_1an,FANAYE
+commune_1an,DIAROUME
+commune_1an,DIALACOTO
+commune_1an,KEUR MABA DIAKHOU
+commune_1an,DIENDER
+commune_1an,KAMB
+commune_1an,KEUR SALOUM DIANE
+commune_1an,DINGUIRAYE
+commune_1an,GAINTHE PATHE
+commune_1an,SADIO
+commune_1an,NIAGHA
+commune_1an,BANI ISRAEL
+commune_1an,MBAYENE
+commune_1an,KELE GUEYE
+commune_1an,JAXAAY-PARCELLES
+commune_1an,DJINACKY
+commune_1an,DIARERE
+commune_1an,DODEL
+commune_1an,BOULAL
+commune_1an,KOULOR
+commune_1an,CHERIF LO
+commune_1an,LEONA
+commune_1an,GOREE
+commune_1an,THIES NORD
+commune_1an,RUFISQUE NORD
+commune_1an,GOLF SUD
+commune_1an,GRAND DAKAR
+commune_1an,PIKINE OUEST
+commune_1an,THIES EST
+commune_1an,MEDINA GOUNASS (Guédiawaye)
+commune_1an,OUAKAM
+commune_1an,THIAROYE SUR MER
+commune_1an,GRAND YOFF
+commune_1an,MEDINA EL HADJ
+commune_1an,OREFONDE
+commune_1an,OULAMPANE
+commune_1an,GNIBY
+commune_1an,TOMBORONCOTO
+commune_1an,BOKHOL
+commune_1an,SAKAR
+commune_1an,MADINA FOULBE
+commune_1an,NDIAFFATE
+commune_1an,NDIAGANIAO
+commune_1an,DAROU MOUSTY
+commune_1an,MBELLACADIAO
+commune_1an,LINKERING
+commune_1an,ORKADIERE
+commune_1an,SANTHIABA MANJACK
+commune_1an,TOUBA MBELLA
+commune_1an,GADE ESCALE
+commune_1an,KEVOYE
+commune_1an,DOUMGA LAO
+commune_1an,TANKON
+commune_1an,SINTHIOU MALEME
+commune_1an,MEDINA SABAKH
+commune_1an,TASSETE
+commune_1an,GASSANE
+commune_1an,DIOSSONG
+commune_1an,BADION
+commune_1an,SEBIKOTANE
+commune_1an,BOUTOUPA CAMARACOUNDA
+commune_1an,FASS THIEKENE
+commune_1an,DAROU SALAM  TYP
+commune_1an,BEMBOU
+commune_1an,FASS NGOM
+commune_1an,KAOUR
+commune_1an,GOUMBAYEL
+commune_1an,NDIAGO
+commune_1an,TAIBA NDIAYE
+commune_1an,PETE OUARACK
+commune_1an,MBAR
+commune_1an,NDIOUM NGAINTH
+commune_1an,KAHENE
+commune_1an,YEUMBEUL SUD
+commune_1an,COUMBACARA
+commune_1an,NABADJI CIVOL
+commune_1an,DIEGOUNE
+commune_1an,KATHIOTTE
+commune_1an,LAMBAYE
+commune_1an,FONGOLIMBI
+commune_1an,NGNITH
+commune_1an,SAN SAMBA
+commune_1an,SINTHIOU FISSA
+commune_1an,THIARE
+commune_1an,SANDIARA
+commune_1an,DIOKOUL DIAWRIGNE
+commune_1an,LOUL SESSENE
+commune_1an,PAROUMBA
+commune_1an,WOURO SIDY
+commune_1an,OUKOUT
+commune_1an,NDIOGNICK
+commune_1an,NGOHE
+commune_1an,ETHIOLO
+commune_1an,MBOLO BIRANE
+commune_1an,DIACOUNDA
+commune_1an,NDOGA BABACAR
+commune_1an,PAOSKOTO
+commune_1an,NGOUNDIANE
+commune_1an,LABGAR
+commune_1an,DIONEWAR
+commune_1an,BIGNARABE
+commune_1an,SANGALKAM
+commune_1an,NIASSIA
+commune_1an,RIBOT ESCALE
+commune_1an,MISSIRAH (Mbacké)
+commune_1an,MISSIRAH SIRIMANA
+commune_1an,KOLIBANTANG
+commune_1an,BOYNGUEL BAMBA
+commune_1an,NGUELOU
+commune_1an,MERINA DAKHAR
+commune_1an,KEUR MOMAR SARR
+commune_1an,OUADIOUR
+commune_1an,SAGNA
+commune_1an,KOUTHIABA WOLOF
+commune_1an,MALIKA
+commune_1an,THIETTY
+commune_1an,NIAMONE
+commune_1an,NDONDOL
+commune_1an,DJIREDJI
+commune_1an,GABOU
+commune_1an,NDIEBEL
+commune_1an,DIASS
+commune_1an,LORO
+commune_1an,NIAKHAR
+commune_1an,SARE COLY SALLE
+commune_1an,NDIAYENE PEINDAO
+commune_1an,DIAMBATI
+commune_1an,MISSIRAH (Tamba)
+commune_1an,NDRAME ESCALE
+commune_1an,FANDENE
+commune_1an,MBOULA
+commune_1an,KEUR SAMBA GUEYE
+commune_1an,KEREWANE
+commune_1an,MAKA YOP
+commune_1an,TAÏF
+commune_1an,SIMBANDI BRASSOU
+commune_1an,BOUTOUCOUFARA
+commune_1an,NGANDIOUF
+commune_1an,MBEDIENE
+commune_1an,KEUR MASSAR SUD
+commune_1an,KAFOUNTINE
+commune_1an,DIOUROUP
+commune_1an,GAMADJI SARE
+commune_1an,DEALY
+commune_1an,SINTHIOU BOCAR ALI
+commune_1an,MONT ROLLAND
+commune_1an,NGUEUNE SARR
+commune_1an,DAKAR-PLATEAU
+commune_1an,RUFISQUE EST
+commune_1an,SAM NOTAIRE
+commune_1an,BISCUITERIE
+commune_1an,PIKINE EST
+commune_1an,THIES OUEST
+commune_1an,NDIAREME LIMAMOULAYE
+commune_1an,NGOR
+commune_1an,TIVAOUANE-DIACKSAO
+commune_1an,PATTE D’OIE
+commune_1an,TANKANTO ESCALE
+commune_1an,DABIA
+commune_1an,SINDIAN
+commune_1an,KAHI
+commune_1an,KEUR SAMBA KANE
+commune_1an,DINDEFELO
+commune_1an,GAE
+commune_1an,DIANNAH BA
+commune_1an,SADATOU
+commune_1an,NDIEDIENG
+commune_1an,MBADIANE
+commune_1an,NDIOB
+commune_1an,MEDINA GOUNASS (Vélingara)
+commune_1an,AOURE
+commune_1an,DIAMAL
+commune_1an,NDINDY
+commune_1an,MERY
+commune_1an,DJINANY
+commune_1an,NGAYENE
+commune_1an,THIARNY
+commune_1an,DIAGANE BARKA
+commune_1an,YENE
+commune_1an,OUDALAYE
+commune_1an,NIAGUIS
+commune_1an,IDA MOURIDE
+commune_1an,KAEL
+commune_1an,NDIEBENE GANDIOLE
+commune_1an,MANGAROUNGOU SANTO
+commune_1an,KOAR
+commune_1an,NGATHIE NAOUDE
+commune_1an,DAROU KHOUDOSS
+commune_1an,THIAMENE
+commune_1an,KHELCOM
+commune_1an,MERETO
+commune_1an,MAMPATIM
+commune_1an,OGO
+commune_1an,KARTHIACK
+commune_1an,MEDINATOUL SALAM 2
+commune_1an,NGOGOM
+commune_1an,RONKH
+commune_1an,DJIBABOUYA
+commune_1an,COM .KIDIRA
+commune_1an,KEUR BAKA
+commune_1an,SESSENE
+commune_1an,KAB GAYE
+commune_1an,PALMARIN FACAO
+commune_1an,PAKOUR
+commune_1an,HAMADY HOUNARE
+commune_1an,MBEULEUP
+commune_1an,PATAR
+commune_1an,OUBADJI
+commune_1an,GALOYA TOUCOULEUR
+commune_1an,INOR
+commune_1an,NIANI TOUCOULEUR
+commune_1an,POROKHANE
+commune_1an,THIENABA
+commune_1an,OUARKHOH
+commune_1an,DJIRNDA
+commune_1an,BOUROUCO
+commune_1an,TIVAOUANE PEULH-NIAGHA
+commune_1an,NGHAYE
+commune_1an,SABODALA
+commune_1an,KOUSSAN
+commune_1an,OUROUR
+commune_1an,PEKESSE
+commune_1an,NGUER MALAL
+commune_1an,PATAR LIA
+commune_1an,PASS KOTO
+commune_1an,OUONCK
+commune_1an,NGOYE
+commune_1an,MOUDERY
+commune_1an,THIOMBY
+commune_1an,SINDIA
+commune_1an,SAGATTA GUETH
+commune_1an,NEMATABA
+commune_1an,NIANDANE
+commune_1an,FAOUNE
+commune_1an,NETTEBOULOU
+commune_1an,WACK NGOUNA
+commune_1an,KEUR MOUSSA
+commune_1an,TESSEKRE FORAGE
+commune_1an,NIORO ALASSANE TALL
+commune_1an,NIAMING
+commune_1an,MISSIRAH WADENE
+commune_1an,BAGHERE
+commune_1an,DIANKE MAKHA
+commune_1an,NIAKHENE
+commune_1an,NGUIDILE
+commune_1an,KATABA 1
+commune_1an,TATTAGUINE
+commune_1an,GUEDE VILLAGE
+commune_1an,SAGATTA DJOLOF
+commune_1an,KOTHIARY
+commune_1an,NOTTO GOUYE DIAMA
+commune_1an,SAKAL
+commune_1an,MEDINA
+commune_1an,RUFISQUE OUEST
+commune_1an,HLM
+commune_1an,PIKINE NORD
+commune_1an,WAKHINANE NIMZATT
+commune_1an,YOFF
+commune_1an,DIAMAGUENE SICAP-MBAO
+commune_1an,PARCELLES ASSAINIES
+commune_1an,GUIRO YERO BOCAR
+commune_1an,NGUIDILOGNE
+commune_1an,SUELLE
+commune_1an,NINEFECHA
+commune_1an,NDOMBO SANDJIRY
+commune_1an,KOUSSY
+commune_1an,TOUMBOURA
+commune_1an,NDOYENE
+commune_1an,THIARE NDIALGUI
+commune_1an,SINTHIANG KOUNDARA
+commune_1an,DEMBANCANE
+commune_1an,KEUR NGALGOU
+commune_1an,AERE LAO
+commune_1an,NDIAMALATHIEL
+commune_1an,THIEL
+commune_1an,MBAM
+commune_1an,MADINA
+commune_1an,MPAL
+commune_1an,SIMBADI BALANTE
+commune_1an,KHELCOM-BIRAME
+commune_1an,MBORO
+commune_1an,GUET ARDO
+commune_1an,NDIOBENE SAMBA LAMO
+commune_1an,NDAME
+commune_1an,DIALAMBERE
+commune_1an,MANGAGOULACK
+commune_1an,DIAMAGADIO
+commune_1an,REFANE
+commune_1an,ROSS-BETHIO
+commune_1an,NDOFFANE
+commune_1an,THIADIAYE
+commune_1an,NDANDE
+commune_1an,DJILASSE
+commune_1an,SINTHIOU BAMAMBE-BANADJI
+commune_1an,SEGRE-GATTA
+commune_1an,TOCKY GARE
+commune_1an,PETE
+commune_1an,KANDION MANGANA
+commune_1an,TAÏBA NIASSENE
+commune_1an,TOUBA TOUL
+commune_1an,KOULINTO
+commune_1an,TOUBA FALL
+commune_1an,SINTHIOU MAMADOU BOUBOU
+commune_1an,DARA MBOSS
+commune_1an,SYER
+commune_1an,PAYAR
+commune_1an,TENGHORI
+commune_1an,THIAKAR
+commune_1an,DIAWARA
+commune_1an,GANDIAYE
+commune_1an,NGUEKHOKH
+commune_1an,THIOLOM FALL
+commune_1an,KANDIAYE
+commune_1an,MADINA WANDIFA
+commune_1an,KEUR MANDONGO
+commune_1an,KAYAR
+commune_1an,YANG YANG
+commune_1an,TOUBACOUTA
+commune_1an,PATA
+commune_1an,DIOUBOUDOU
+commune_1an,KOMOTI
+commune_1an,THILMAKHA
+commune_1an,NIOMRE
+commune_1an,DIOULOULOU
+commune_1an,BODE LAO
+commune_1an,THIAMENE PASSE
+commune_1an,PIRE GOUREYE
+commune_1an,GUEULE TAPEE-FASS-COLOBANE (DAKAR)
+commune_1an,HANN-BEL AIR
+commune_1an,DALIFORT
+commune_1an,MERMOZ-SACRE COEUR
+commune_1an,THIAROYE GARE
+commune_1an,CAMBERENE
+commune_1an,SALIKEGNE
+commune_1an,THILOGNE
+commune_1an,OUDOUCAR
+commune_1an,SAM YABAL
+commune_1an,DIAKHAO
+commune_1an,ODOBERE
+commune_1an,TAIBA MOUTOUPHA
+commune_1an,GOLLERE
+commune_1an,NDIAMACOUTA
+commune_1an,NIASSENE
+commune_1an,NDIOUMANE
+commune_1an,YARANG BALANTE
+commune_1an,FASS
+commune_1an,NDIAGNE
+commune_1an,MEDINA CHERIF
+commune_1an,MLOMP (Bignona)
+commune_1an,NGANDA
+commune_1an,ROSSO
+commune_1an,THIEPPE
+commune_1an,TOURE MBONDE
+commune_1an,DABALY
+commune_1an,TOUBA MOSQUEE
+commune_1an,PANAL OUOLOF
+commune_1an,MALEM NIANI
+commune_1an,SIBASSOR
+commune_1an,NGAPAROU
+commune_1an,NGOURANE OUOLOF
+commune_1an,DIAOUBE-KABENDOU
+commune_1an,KEUR MADIABEL
+commune_1an,MBEULEUKHE
+commune_1an,KARANG POSTE
+commune_1an,TANAFF
+commune_1an,DEMETTE
+commune_1an,AFFE DJOLOF
+commune_1an,PAMBAL
+commune_1an,FANN-POINT E-AMITIE
+commune_1an,SICAP LIBERTE
+commune_1an,DJIDAH THIAROYE KAO
+commune_1an,MBAO
+commune_1an,SARE YOBA DIEGA
+commune_1an,SAMA KANTA PEULH
+commune_1an,TOUBA MERINA
+commune_1an,OUAOUNDE
+commune_1an,TOUBA LAPPE
+commune_1an,MBOUMBA
+commune_1an,PASSY
+commune_1an,TOUBA MBOUL
+commune_1an,DIATTACOUNDA
+commune_1an,DABO
+commune_1an,GUEOUL
+commune_1an,DAROU SALAM
+commune_1an,MBOSS
+commune_1an,POPENGUINE
+commune_1an,KOUNKANE
+commune_1an,GUEDE CHANTIER
+commune_1an,DIEUPPEUL DERKLE
+commune_1an,GUINAW RAIL NORD
+commune_1an,DIANAH MALARY
+commune_1an,MBACKE CADIOR
+commune_1an,SEMME
+commune_1an,WALALDE
+commune_1an,SOUM
+commune_1an,DAROU NAHIM
+commune_1an,SAMINE
+commune_1an,SALY PORTUDAL
+commune_1an,GUINAW RAIL SUD
+commune_1an,TAIBA TIECKENE
+commune_1an,SOMONE
+commune_1an,A l'étranger
+commune_1an,Ne sait pas
+dep_1an,KOLDA
+dep_1an,DAKAR
+dep_1an,MATAM
+dep_1an,BIGNONA
+dep_1an,KAFFRINE
+dep_1an,BAMBEY
+dep_1an,KEDOUGOU
+dep_1an,DAGANA
+dep_1an,SEDHIOU
+dep_1an,BAKEL
+dep_1an,KAOLACK
+dep_1an,MBOUR
+dep_1an,KEBEMER
+dep_1an,FATICK
+dep_1an,VELINGARA
+dep_1an,PIKINE
+dep_1an,KANEL
+dep_1an,OUSSOUYE
+dep_1an,BIRKELANE
+dep_1an,DIOURBEL
+dep_1an,SALEMATA
+dep_1an,PODOR
+dep_1an,BOUNKILING
+dep_1an,TAMBACOUNDA
+dep_1an,NIORO
+dep_1an,THIES
+dep_1an,LINGUERE
+dep_1an,FOUNDIOUGNE
+dep_1an,MEDINA YORO FOULAH
+dep_1an,RUFISQUE
+dep_1an,RANEROU
+dep_1an,ZIGUINCHOR
+dep_1an,KOUNGHEUL
+dep_1an,MBACKE
+dep_1an,SARAYA
+dep_1an,SAINT-LOUIS
+dep_1an,GOUDOMP
+dep_1an,GOUDIRY
+dep_1an,GUINGUINEO
+dep_1an,TIVAOUANE
+dep_1an,LOUGA
+dep_1an,GOSSAS
+dep_1an,GUEDIAWAYE
+dep_1an,MALEM HODDAR
+dep_1an,KOUMPENTOUM
+dep_1an,KEUR MASSAR
+dep_1an,Ne sait pas
+region_1an,KOLDA
+region_1an,DAKAR
+region_1an,MATAM
+region_1an,ZIGUINCHOR
+region_1an,KAFFRINE
+region_1an,DIOURBEL
+region_1an,KEDOUGOU
+region_1an,SAINT-LOUIS
+region_1an,SEDHIOU
+region_1an,TAMBACOUNDA
+region_1an,KAOLACK
+region_1an,THIES
+region_1an,LOUGA
+region_1an,FATICK
+scolarisation,"non, n'a jamais fréquenté"
+scolarisation,"oui, a fréquenté"
+scolarisation,"oui, fréquente actuellement"
+branche_etudes,Français
+branche_etudes,Franco-arabe
+branche_etudes,Arabe pur
+branche_etudes,Coranique
+branche_etudes,Autre
+niv_etudes,Petite section
+niv_etudes,Moyenne section
+niv_etudes,Grande section
+niv_etudes,Cours d'initiation (CI)
+niv_etudes,Cours préparatoire (CP)
+niv_etudes,Cours élémentaire 1ère année (CE1)
+niv_etudes,Cours élémentaire 2ème année (CE2)
+niv_etudes,Cours moyen 1ère année (CM1)
+niv_etudes,Cours moyen 2ème année (CM2)
+niv_etudes,Sixième (6ième)
+niv_etudes,Cinquième (5ième)
+niv_etudes,Quatrième (4ième)
+niv_etudes,Troisième (3ième)
+niv_etudes,Seconde
+niv_etudes,Première
+niv_etudes,Terminale
+niv_etudes,1ère année
+niv_etudes,2ème année
+niv_etudes,Licence/3ième année
+niv_etudes,Maitrise/4ième année/Master1
+niv_etudes,DEA/5ième année/Master2
+niv_etudes,6ième année
+niv_etudes,7ième année
+niv_etudes,8ième année et +
+diplome,Aucun
+diplome,CFEE/CEPE
+diplome,DFEM/BFEM
+diplome,CAP
+diplome,BEP/BEPC
+diplome,BP
+diplome,BT
+diplome,BAC
+diplome,DTS
+diplome,DUT
+diplome,BTS
+diplome,"DUEL, DEUG, DUES"
+diplome,LICENCE
+diplome,MAITRISE
+diplome,MASTER
+diplome,"DEA, DESS"
+diplome,INGENIEUR
+diplome,DOCTORAT
+diplome,Ne sait pas
+formation_pro,Aucun
+formation_pro,Formation formelle
+formation_pro,Formation informelle
+statut_emploi,Occupé
+statut_emploi,Chômeur ayant travaillé
+statut_emploi,A la recherche d un premier emploi
+statut_emploi,Occupé au foyer
+statut_emploi,Etudiant/elève
+statut_emploi,Rentier
+statut_emploi,Personne du 3e age pensionnée (FNR ou IPRES)
+statut_emploi,Personne du 3e age non pensionnée
+statut_emploi,"Autres inactifs, à préciser"
+activite_princ,"Employés de bureau, fonctions générales"
+activite_princ,Exploitants et ouvriers forestiers
+activite_princ,Professeurs d'université et d'établissements d'enseignement supérieur
+activite_princ,"Agriculteurs, subsistance"
+activite_princ,Travailleurs des petits métiers des rues et assimilés
+activite_princ,Directeurs généraux d’entreprise
+activite_princ,"Mathématiciens, actuaires et statisticiens"
+activite_princ,Secrétaires (fonctions générales)
+activite_princ,Cuisiniers
+activite_princ,"Professeurs, enseignement technique et professionnel"
+activite_princ,"Eleveurs de bétail, subsistance"
+activite_princ,"Directeurs et gérants, commerce de détail et de gros"
+activite_princ,Vendeurs ambulants (à l'exception de l'alimentation)
+activite_princ,Agriculteurs et ouvriers qualifiés des cultures et de l'élevage à but commercial
+activite_princ,Spécialistes des médecines traditionnelles et des médecines complémentaires
+activite_princ,Praticiens des médecines traditionnelles et des médecines complémentaires
+activite_princ,Caissiers et billettistes
+activite_princ,"Directeurs et cadres de direction, technologies de l'information et des communications"
+activite_princ,"Professeurs, enseignement secondaire"
+activite_princ,"Agriculteurs et éleveurs, subsistance"
+activite_princ,Praticiens paramédicaux
+activite_princ,Techniciens et assistants vétérinaires
+activite_princ,"Pêcheurs, chasseurs, trappeurs et cueilleurs, subsistance"
+activite_princ,Vétérinaires
+activite_princ,Matelots de pont et assimilés
+activite_princ,Conducteurs de machines pour la fabrication de denrées alimentaires et de produits connexes
+activite_princ,Membres des corps législatifs
+activite_princ,Physiciens et astronomes
+activite_princ,Techniciens des sciences chimiques et physiques
+activite_princ,Agents d'accueil et stewards
+activite_princ,"Agriculteurs et ouvriers qualifiés, cultures de plein champ"
+activite_princ,Constructeurs de maisons
+activite_princ,Mineurs et conducteurs d'installations de mine
+activite_princ,Aides de ménage à domicile
+activite_princ,"Directeurs et cadres de direction, services financiers"
+activite_princ,Médecins généralistes
+activite_princ,Techniciens d'appareils électromédicaux
+activite_princ,Guichetiers de banque et assimilés
+activite_princ,Vendeurs à l'étal et sur les marchés
+activite_princ,Mouleurs et noyauteurs de fonderie
+activite_princ,Monteurs en construction mécanique
+activite_princ,Manoeuvres de l'agriculture
+activite_princ,"Directeurs et cadres de direction,  agriculture et sylviculture"
+activite_princ,Courtiers en valeurs et cambistes
+activite_princ,Aides comptables et teneurs de livres
+activite_princ,Gardes d'enfants
+activite_princ,Mécaniciens-réparateurs d'instruments de précision
+activite_princ,Conducteurs de locomotives
+activite_princ,Manoeuvres des mines et des carrières
+activite_princ,"Directeurs et gérants, hôtellerie"
+activite_princ,Cadres comptables
+activite_princ,Professions juridiques intermédiaires et assimilées
+activite_princ,Employés de bibliothèque
+activite_princ,Pompiers
+activite_princ,Electriciens du bâtiment et assimilés
+activite_princ,"Cuisiniers, restauration rapide"
+activite_princ,Analystes de systèmes
+activite_princ,"Techniciens des technologies de l'information et des communications, opérations"
+activite_princ,"Bouchers, poissonniers et assimilés"
+activite_princ,Avocats
+activite_princ,"Manoeuvres, enlèvement des ordures et matériel recyclable"
+activite_princ,"Superviseurs, mines"
+activite_princ,Eleveurs et ouvriers qualifiés de l'élevage de bétail
+activite_princ,Couvreurs et zingueurs
+activite_princ,Conducteurs d'installations de transformation et de traitement des métaux
+activite_princ,Laveurs et repasseurs de linge à la main
+activite_princ,"Directeurs et cadres de direction, ventes et commercialisation"
+activite_princ,Cadres infirmiers
+activite_princ,Personnel infirmier (niveau intermédiaire)
+activite_princ,Consultants et employés d'agence de voyages
+activite_princ,"Commerçants, magasins"
+activite_princ,Aquaculteurs et ouvriers de l'aquaculture
+activite_princ,"Forgerons, estampeurs et conducteurs de presses à forger"
+activite_princ,"Directeurs et cadres de direction, industrie manufacturière"
+activite_princ,Agents d'assurances
+activite_princ,Employés du service des stocks
+activite_princ,Aides-soignants en institution
+activite_princ,Compositeurs et préparateurs en forme imprimante et assimilés
+activite_princ,Conducteurs de motocycles
+activite_princ,Emballeurs à la main et autres manoeuvres des industries manufacturières
+activite_princ,"Analystes, gestion et organisation"
+activite_princ,Athlètes et sportifs de compétition
+activite_princ,Mécaniciens et réparateurs d'appareils électroniques
+activite_princ,Spécialistes des bases de données
+activite_princ,Techniciens de radio-télévision et d'enregistrement audio-visuel
+activite_princ,Métiers qualifiés du traitement du bois
+activite_princ,Archivistes paléographes et conservateurs de musée
+activite_princ,"Messagers, porteurs de bagages et livreurs de colis"
+activite_princ,"Biologistes, botanistes, zoologistes et assimilés"
+activite_princ,Conducteurs d'installations de production d'énergie
+activite_princ,Dactylographes et opérateurs de traitement de texte
+activite_princ,Serveurs
+activite_princ,Peintres en bâtiment et poseurs de papiers peints
+activite_princ,Conducteurs d'installations et de machines de traitement chimique
+activite_princ,Mécaniciens et réparateurs de véhicules à moteur
+activite_princ,Agents concessionnaires
+activite_princ,Conducteurs d'autobus et de tramways
+activite_princ,Conducteurs de véhicules à bras et à pédales
+activite_princ,"Directeurs et gérants, centres sportifs, centres de loisirs et centres culturels"
+activite_princ,Spécialistes de la publicité et de la commercialisation
+activite_princ,Photographes
+activite_princ,"Tailleurs, couturiers, fourreurs, modistes et chapeliers"
+activite_princ,Economistes
+activite_princ,"Spécialistes, sciences techniques de la production et de l'industrie"
+activite_princ,Techniciens des sciences de la vie (à l'exception de la médecine)
+activite_princ,Coiffeurs
+activite_princ,Conducteurs de machines pour la fabrication des produits en caoutchouc
+activite_princ,Mannequins et autres modèles
+activite_princ,"Cadres de direction, garde d'enfants"
+activite_princ,"Instituteurs, enseignement primaire"
+activite_princ,"Superviseurs, travail de bureau"
+activite_princ,Conducteurs d'engins mobiles agricoles et forestiers
+activite_princ,Scaphandriers et plongeurs
+activite_princ,Auteurs et autres écrivains
+activite_princ,Ingénieurs électriciens
+activite_princ,Officiers mécaniciens de navires
+activite_princ,"Intendants et superviseurs des services de nettoyage de bureaux, des hôtels et d'autres établissements"
+activite_princ,"Conducteurs de machines à préparer les fibres, à filer et à bobiner"
+activite_princ,Assistants et thérapeutes en médecine dentaire
+activite_princ,Spécialistes des méthodes d'enseignement
+activite_princ,Inspecteurs des douanes et des frontières
+activite_princ,Artistes plasticiens
+activite_princ,"Architectes, bâtiment"
+activite_princ,"Astrologues, diseurs de bonne aventure et assimilés"
+activite_princ,Dentistes
+activite_princ,Conducteurs d'installations pour la fabrication du papier et de la pâte à papier
+activite_princ,Conducteurs d'installations de verrerie et de céramique
+activite_princ,Cadres supérieurs de l'administration publique
+activite_princ,Météorologues
+activite_princ,Techniciens du génie civil
+activite_princ,Contrôleurs et receveurs de transports publics
+activite_princ,Arboriculteurs et ouvriers qualifiés de l'arboriculture
+activite_princ,Maçons
+activite_princ,Conducteurs d'installations de préparation des minerais et de la roche
+activite_princ,"Agents d'entretien dans les bureaux, les hôtels et autres établissements"
+activite_princ,"Directeurs et cadres de direction, ressources humaines"
+activite_princ,Médecins spécialistes
+activite_princ,Techniciens de laboratoire médical
+activite_princ,Croupiers et assimilés dans le secteur des jeux de hasard
+activite_princ,Vendeurs ambulants de comestibles
+activite_princ,Soudeurs et oxycoupeurs
+activite_princ,Monteurs d'appareils électriques et électroniques
+activite_princ,Manoeuvres de l'élevage
+activite_princ,"Directeurs et cadres de direction, aquaculture et pêche"
+activite_princ,Responsables des prêts
+activite_princ,Employés de services statistiques ou financiers
+activite_princ,Aides-enseignants
+activite_princ,Facteurs et accordeurs d'instruments de musique
+activite_princ,"Serre-freins, aiguilleurs et agents de manœuvre"
+activite_princ,Manoeuvres de chantier de travaux publics
+activite_princ,"Directeurs et gérants, restauration"
+activite_princ,Conseillers en finances et investissements
+activite_princ,Professions intermédiaires du travail social
+activite_princ,Employés de service du courrier
+activite_princ,Agents de police
+activite_princ,Mécaniciens et ajusteurs d'appareils électriques
+activite_princ,Aides de cuisine
+activite_princ,Concepteurs de logiciels
+activite_princ,"Techniciens des technologies de l'information et des communications, soutien aux utilisateurs"
+activite_princ,"Boulangers, pâtissiers et confiseurs"
+activite_princ,Magistrats
+activite_princ,Trieurs de déchets
+activite_princ,"Superviseurs, industries manufacturières"
+activite_princ,Aviculteurs et ouvriers qualifiés de l'aviculture
+activite_princ,Poseurs de revêtements de sol et carreleurs
+activite_princ,Conducteurs d'installations de traitement superficiel des métaux
+activite_princ,Laveurs de véhicules
+activite_princ,"Directeurs et cadres de direction, publicité et relations publiques"
+activite_princ,Sages-femmes
+activite_princ,Sages-femmes (niveau intermédiaire)
+activite_princ,Employés de centre d'appel
+activite_princ,"Superviseurs, magasins"
+activite_princ,Pêcheurs de la pêche côtière et en eaux intérieures
+activite_princ,Outilleurs et assimilés
+activite_princ,"Directeurs et cadres de direction, mines"
+activite_princ,Représentants et techniciens commerciaux
+activite_princ,Employés du service d'ordonnancement de la production
+activite_princ,Aides-soignants à domicile
+activite_princ,Imprimeurs
+activite_princ,Chauffeurs de taxi et conducteurs d'automobiles et de camionnettes
+activite_princ,"Spécialistes, administration et politiques"
+activite_princ,Entraîneurs sportifs et arbitres de sport
+activite_princ,"Monteurs et réparateurs, technologies de l'information et des communications"
+activite_princ,Administrateurs de systèmes
+activite_princ,Techniciens de télécommunications
+activite_princ,"Ebénistes, menuisiers et assimilés"
+activite_princ,"Bibliothécaires, documentalistes et professions assimilées"
+activite_princ,Manoeuvres polyvalents
+activite_princ,Agronomes et assimilés
+activite_princ,Conducteurs d'incinérateurs et d'installations de traitement de l'eau
+activite_princ,Opérateurs sur clavier numérique
+activite_princ,Barmen
+activite_princ,"Laqueurs, vernisseurs et assimilés"
+activite_princ,Conducteurs de machines pour la fabrication des produits photographiques
+activite_princ,Mécaniciens et réparateurs de moteurs d'avion
+activite_princ,Organisateurs de conférences et d'événements
+activite_princ,Conducteurs de poids lourds et de camions
+activite_princ,Conducteurs de véhicules et de machines à traction animale
+activite_princ,Spécialistes des relations publiques
+activite_princ,Décorateurs et designers d'intérieurs
+activite_princ,Métiers qualifiés de la coupe de vêtements et assimilés
+activite_princ,"Sociologues, anthropologues et assimilés"
+activite_princ,Ingénieurs civils
+activite_princ,"Techniciens, agriculture et élevage"
+activite_princ,Esthéticiens et assimilés
+activite_princ,Conducteurs de machines pour la fabrication de produits en matières plastiques
+activite_princ,Démonstrateurs en magasin
+activite_princ,"Cadres de direction, services de santé"
+activite_princ,Educateurs de la petite enfance
+activite_princ,"Secrétaires, services juridiques"
+activite_princ,Conducteurs d'engins de terrassement et de matériels similaires
+activite_princ,Boutefeux
+activite_princ,Journalistes
+activite_princ,Ingénieurs électroniciens
+activite_princ,Officiers de pont et pilotes
+activite_princ,Gouvernantes et intendants à domicile
+activite_princ,Conducteurs de métiers mécaniques à tisser et à tricoter
+activite_princ,Techniciens de dossiers médicaux
+activite_princ,"Enseignants, éducation spécialisée"
+activite_princ,Contrôleurs des impôts
+activite_princ,"Compositeurs, musiciens et chanteurs"
+activite_princ,Architectes paysagistes
+activite_princ,Personnel de compagnie et valets de chambre
+activite_princ,Pharmaciens
+activite_princ,Conducteurs d'installations pour le travail du bois
+activite_princ,Chauffeurs de machines à vapeur et de chaudières
+activite_princ,Chefs traditionnels et chefs de village
+activite_princ,Chimistes
+activite_princ,Techniciens en électricité
+activite_princ,Guides
+activite_princ,Agriculteurs et ouvriers qualifiés de l'horticulture et des pépinières
+activite_princ,Fendeurs et tailleurs de pierre
+activite_princ,"Foreurs, sondeurs de puits et assimilés"
+activite_princ,"Directeurs et cadres de direction, stratégie et planifications"
+activite_princ,Techniciens et assistants pharmaciens et préparateurs en pharmacie
+activite_princ,Prêteurs sur gages et bailleurs de fonds
+activite_princ,Tôliers-chaudronniers
+activite_princ,Manoeuvres de l'agriculture et de l'élevage
+activite_princ,Professions intermédiaires de la comptabilité
+activite_princ,"Commis, service de paie"
+activite_princ,Joailliers et orfèvres
+activite_princ,Manoeuvres du bâtiment
+activite_princ,Analystes financiers
+activite_princ,Professions intermédiaires des religions
+activite_princ,"Codeurs, correcteurs d'épreuves et assimilés"
+activite_princ,Gardiens de prison
+activite_princ,Monteurs et réparateurs de lignes électriques
+activite_princ,Concepteurs de sites Internet et de multimédia
+activite_princ,"Techniciens, réseaux et systèmes d'ordinateurs"
+activite_princ,Fabricants des produits laitiers
+activite_princ,Balayeurs et manoeuvres assimilés
+activite_princ,"Superviseurs, bâtiment"
+activite_princ,"Apiculteurs, sériciculteurs et ouvriers qualifiés de l'apiculture et de la sériciculture"
+activite_princ,Plâtriers
+activite_princ,Laveurs de vitres
+activite_princ,"Directeurs et cadres de direction, recherche-développement"
+activite_princ,Téléphonistes-standardistes
+activite_princ,"Vendeurs, magasin"
+activite_princ,Pêcheurs de la pêche en haute mer
+activite_princ,Régleurs et conducteurs de machines-outils
+activite_princ,"Directeurs et cadres de direction, bâtiment"
+activite_princ,Acheteurs
+activite_princ,Employés du service des transports
+activite_princ,Relieurs et assimiles
+activite_princ,"Spécialistes, ressources humaines et évolution de carrière"
+activite_princ,"Instructeurs et animateurs de programmes, loisirs et activités de remise en forme"
+activite_princ,Spécialistes des réseaux d'ordinateurs
+activite_princ,Régleurs et conducteurs de machines à bois
+activite_princ,Encaisseurs de distributeurs automatiques à prépaiement et releveurs de compteurs
+activite_princ,Spécialistes de la protection de l'environnement
+activite_princ,Conducteurs d'installations de traitement chimique
+activite_princ,Ravaleurs de façades et ramoneurs
+activite_princ,Mécaniciens et réparateurs de machines agricoles et industrielles
+activite_princ,Agents d'emploi et de recrutement de main-d'œuvre
+activite_princ,Manutentionnaires
+activite_princ,"Spécialistes des ventes, secteurs médical et technique (à l'exception des TIC)"
+activite_princ,"Techniciens de galeries d'art, de musées et de bibliothèques"
+activite_princ,"Couseurs, brodeurs et assimilés"
+activite_princ,"Philosophes, historiens et spécialistes des sciences politiques"
+activite_princ,Ingénieurs écologistes
+activite_princ,"Techniciens, sylviculture"
+activite_princ,Conducteurs de machines de papeterie
+activite_princ,Vendeurs au porte à porte
+activite_princ,"Cadres de direction, services aux personnes âgées"
+activite_princ,Secrétaires d'administration et secrétaires exécutifs
+activite_princ,"Conducteurs de grues, d'engins de levage divers et de matériels similaires"
+activite_princ,Classeurs et essayeurs de produits (à l'exception des aliments et des boissons)
+activite_princ,"Traducteurs, interprètes et linguistes"
+activite_princ,Spécialistes des télécommunications
+activite_princ,Pilotes d'avions et assimilés
+activite_princ,Concierges
+activite_princ,Conducteurs de machines à coudre
+activite_princ,Agents de santé communautaire
+activite_princ,Autres professeurs de langues
+activite_princ,Agents des services publics accordant des prestations sociales
+activite_princ,Danseurs et chorégraphes
+activite_princ,Concepteurs modélistes de produits et de vêtements
+activite_princ,Agents de pompes funèbres et embaumeurs
+activite_princ,"Spécialistes de la salubrité de l'environnement, de l'hygiène et de la santé au travail"
+activite_princ,"Conducteurs de machines d'emballage, d'embouteillage et d'étiquetage"
+activite_princ,Dirigeants et cadres supérieurs d'organisations spécialisées
+activite_princ,Géologues et géophysiciens
+activite_princ,Techniciens en électronique
+activite_princ,"Agriculteurs et ouvriers qualifiés, cultures diversifiées"
+activite_princ,"Constructeurs en béton armé, maçons ragréeurs et assimilés"
+activite_princ,"Conducteurs de machines à fabriquer du ciment, de la pierre et d'autres produits minéraux"
+activite_princ,Techniciens de prothèses médicales et dentaires
+activite_princ,Encaisseurs et assimilés
+activite_princ,Charpentiers métalliers et monteurs de charpentes métalliques
+activite_princ,"Manoeuvres, cultures maraîchères et horticulture"
+activite_princ,"Professions intermédiaires de la statistique, des mathématiques et assimilées"
+activite_princ,Potiers et assimilés (produits céramiques et abrasifs)
+activite_princ,Ecrivains publics et assimilés
+activite_princ,Agents de sécurité
+activite_princ,Programmeurs d'applications
+activite_princ,Techniciens de l'Internet
+activite_princ,"Conserveurs de fruits, de légumes et assimilés"
+activite_princ,Monteurs en isolation thermique et acoustique
+activite_princ,"Réceptionnistes, hôtellerie"
+activite_princ,Chasseurs et trappeurs
+activite_princ,"Meuleurs, polisseurs et affûteurs"
+activite_princ,"Directeurs et cadres de direction, approvisionnement, distribution et assimilés"
+activite_princ,Courtiers en marchandises
+activite_princ,Spécialistes de la formation du personnel
+activite_princ,Porteurs d'eau et ramasseurs de bois de feu
+activite_princ,Conducteurs d'installations de raffinage de pétrole et de gaz naturel
+activite_princ,Réparateurs de bicyclettes et assimilés
+activite_princ,Agents immobiliers
+activite_princ,Garnisseurs de rayons
+activite_princ,"Spécialistes des ventes, technologies de l'information et des communications"
+activite_princ,Chefs cuisiniers
+activite_princ,Tapissiers et assimilés
+activite_princ,Psychologues
+activite_princ,Ingénieurs mécaniciens
+activite_princ,Télévendeurs
+activite_princ,"Cadres de direction, services sociaux"
+activite_princ,Secrétaires médicaux/ales
+activite_princ,Conducteurs de chariots élévateurs
+activite_princ,Fumigateurs et préposés au contrôle de la vermine et des mauvaises herbes
+activite_princ,Contrôleurs de la circulation aérienne
+activite_princ,"Conducteurs de machines à blanchir, à teindre et à nettoyer les tissus"
+activite_princ,Opticiens
+activite_princ,Autres professeurs de musique
+activite_princ,Agents des services publics accordant des permis et des licences
+activite_princ,"Metteurs en scène de cinéma, de théâtre et d'autres spectacles"
+activite_princ,Urbanistes et ingénieurs de la circulation routière
+activite_princ,Toiletteurs et gardiens d'animaux
+activite_princ,Physiothérapeutes
+activite_princ,Techniciens en construction mécanique
+activite_princ,Charpentiers en bois et menuisiers du bâtiment
+activite_princ,Gréeurs et épisseurs de câbles
+activite_princ,Manoeuvres forestiers
+activite_princ,Commissaires-priseurs et autres experts en évaluation
+activite_princ,"Souffleurs, mouleurs, tailleurs, meuleurs et polisseurs de verre"
+activite_princ,Classeurs-archivistes
+activite_princ,Dégustateurs et classeurs de denrées alimentaires et de boissons
+activite_princ,Vitriers
+activite_princ,"Employés, service d'information"
+activite_princ,"Contrôleurs des processus industriels, métallurgie"
+activite_princ,Autres professions intermédiaires de la culture et de la création artistique
+activite_princ,"Tanneurs, peaussiers et mégissiers"
+activite_princ,Spécialistes du travail social
+activite_princ,Ingénieurs chimistes
+activite_princ,Pompistes
+activite_princ,"Cadres de direction, éducation"
+activite_princ,Techniciens de la sécurité aérienne
+activite_princ,Conducteurs de machines à préparer les fourrures et le cuir
+activite_princ,Techniciens et assistants en physiothérapie
+activite_princ,Autres professeurs de disciplines artistiques
+activite_princ,Inspecteurs et enquêteurs de police
+activite_princ,Acteurs
+activite_princ,Cartographes et géomètres
+activite_princ,Moniteurs d'auto-école
+activite_princ,Diététiciens et spécialistes de la nutrition
+activite_princ,Techniciens en chimie industrielle
+activite_princ,Manoeuvres pêcheurs et aquaculteurs
+activite_princ,"Peintres d'enseignes, peintres-décorateurs et graveurs"
+activite_princ,"Employés, service du personnel"
+activite_princ,Métiers qualifiés de la préparation du tabac et de la fabrication des produits du tabac
+activite_princ,Plombiers et tuyauteurs
+activite_princ,Réceptionnistes (fonctions générales)
+activite_princ,Cordonniers et assimilés
+activite_princ,Ministres des cultes
+activite_princ,"Ingénieurs des mines, ingénieurs métallurgistes et assimilés"
+activite_princ,"Commis au comptoir, restauration rapide"
+activite_princ,"Directeurs et cadres de direction, succursales de banque, services financiers et assurances"
+activite_princ,Conducteurs de machines pour la fabrication des chaussures et assimilés
+activite_princ,Assistants médicaux
+activite_princ,Formateurs en technologies de l'information
+activite_princ,"Annonceurs-présentateurs de radio, de télévision et autres médias"
+activite_princ,"Concepteurs graphiques, multimédia - graphistes"
+activite_princ,Audiologistes et orthophonistes
+activite_princ,"Techniciens des mines, techniciens métallurgistes"
+activite_princ,Métiers de l'artisanat sur bois et sur des matériaux similaires
+activite_princ,Mécaniciens-installateurs réfrigération et climatisation
+activite_princ,"Intervieweurs, enquêtes et études de marché"
+activite_princ,Conducteurs de machines de blanchisserie
+activite_princ,"Inspecteurs, salubrité de l'environnement et de la santé au travail, et assimilés"
+activite_princ,Optométristes
+activite_princ,Sans profession
+activite_princ,Dessinateurs industriels
+activite_princ,"Métiers de l'artisanat sur textile, sur cuir et sur des matériaux similaires"
+activite_princ,Ambulanciers
+activite_princ,Techniciens des sciences physiques et techniques non classés ailleurs
+activite_princ,Métiers qualifiés du bâtiment (gros oeuvre) et assimilés non classés ailleurs
+activite_princ,Directeurs des services administratifs non classés ailleurs
+activite_princ,Monteurs et assembleurs non classés ailleurs
+activite_princ,Métiers de l'artisanat non classés ailleurs
+activite_princ,Employés administratifs non classés ailleurs
+activite_princ,"Personnel des services de protection et de sécurité, non classé ailleurs"
+activite_princ,"Concepteurs et analystes de logiciels, et concepteurs de multimédia non classés ailleurs"
+activite_princ,Juristes non classés ailleurs
+activite_princ,"Eleveurs et ouvriers qualifiés de l'élevage commercial et assimilés, non classés ailleurs"
+activite_princ,Autres nettoyeurs
+activite_princ,Employés chargés d'informer la clientèle non classés ailleurs
+activite_princ,"Personnel soignant et assimilé, non classé ailleurs"
+activite_princ,Manoeuvres des industries manufacturières non classés ailleurs
+activite_princ,Spécialistes des bases de données et des réseaux d'ordinateurs non classés ailleurs
+activite_princ,Professions élémentaires non classés ailleurs
+activite_princ,"Techniciens, contrôle de processus industriels non classés ailleurs"
+activite_princ,Agents de services commerciaux non classés ailleurs
+activite_princ,"Directeurs et gérants, services non classés ailleurs"
+activite_princ,"Spécialistes, sciences techniques non classés ailleurs"
+activite_princ,Vendeurs non classés ailleurs
+activite_princ,"Autres cadres de direction, services spécialisés non classés ailleurs"
+activite_princ,Métiers qualifiés de l'industrie et de l'artisanat non classés ailleurs
+activite_princ,"Conducteurs de machines pour la fabrication de produits textiles et d'articles en fourrure et en cuir, non classés aill"
+activite_princ,Professions intermédiaires de la santé non classées ailleurs
+activite_princ,"Spécialistes de l'enseignement, non classés ailleurs"
+activite_princ,Professions intermédiaires de l'application de la loi et  assimilées non classées ailleurs
+activite_princ,Artistes créateurs et exécutants non classés ailleurs
+activite_princ,"Personnel des services directs aux particuliers, non classé ailleurs"
+activite_princ,Spécialistes de la santé non classés ailleurs
+activite_princ,Conducteurs de machines et d'installations fixes non classés ailleurs
+activite_princ,Autres
+sit_occupation,Travailleur indépendant
+sit_occupation,Employeur/Patron
+sit_occupation,Salarié/Employé permanent
+sit_occupation,Salarié/Employé temporaire
+sit_occupation,Apprenti
+sit_occupation,Aide familial
+branche_classif,Agriculture
+branche_classif,Elevage
+branche_classif,Sylviculture
+branche_classif,Pêche et Aquaculture
+branche_classif,Activités extractives
+branche_classif,Agroalimentaire
+branche_classif,Raffinage du pétrole
+branche_classif,Produits chimiques de base
+branche_classif,Matérieaux de construction
+branche_classif,Autres industries manufacturières
+branche_classif,Services spécialisés scientifiques et techniques
+branche_classif,"Production et Distribution d""électricité"
+branche_classif,Services de soutien aux activités de bureau
+branche_classif,"Production et Distribution d""eau"
+branche_classif,Administation publique
+branche_classif,Construction batiment et génie civil
+branche_classif,Enseignement
+branche_classif,Commerce
+branche_classif,Santé et Action sociale
+branche_classif,Transport et Entreposage
+branche_classif,Activités à caractère collectif ou personnel
+branche_classif,Hébergement et Restauration
+branche_classif,Services domestiques
+branche_classif,Information et Communication
+branche_classif,Autres services
+branche_classif,"Activités financières d""assurance"
+branche_classif,Correction territoriale
+branche_classif,Activités immobilières
+secteur_activite,Public
+secteur_activite,Privé formel
+secteur_activite,Informel
+secteur_activite,"ISBLSM (ONG, ASC, Fondations, etc.)"
+sit_mat,Monogame
+sit_mat,Poly/1ère épouse
+sit_mat,Poly/2ié  épouse/2 épouses
+sit_mat,Poly/3iè épouse/3 épouses
+sit_mat,Poly/4iè épouse /4 épouses
+sit_mat,Poly/5iè épouse /5 épouses ou plus
+sit_mat,Célibataire
+sit_mat,Veuf/Veuve
+sit_mat,Divorcé(e)
+sit_mat,Union libre (concubinage)
+sit_mat,Séparé(e)
