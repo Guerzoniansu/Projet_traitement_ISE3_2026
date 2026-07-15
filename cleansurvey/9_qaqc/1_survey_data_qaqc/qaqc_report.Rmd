@@ -1,0 +1,615 @@
+---
+title: "`r params$qaqc_params$report_title`"
+subtitle: "`r params$qaqc_params$report_subtitle`"
+author: "`r params$qaqc_params$report_author`"
+date: "`r format(Sys.time(), '%d %B %Y')`"
+output:
+  html_document:
+    theme: flatly
+    css: qaqc_style.css
+    toc: true
+    toc_float:
+      collapsed: false
+    toc_depth: 3
+    number_sections: true
+    code_folding: hide
+    df_print: paged
+params:
+  qaqc_params: NULL
+---
+
+```{r couverture, echo=FALSE, results='asis'}
+# Page de garde. Le bloc de titre par defaut de rmarkdown est masque par la
+# feuille de style (.title/.subtitle/.author), on le remplace par ce bloc.
+# image_uri() encode les logos en base64 : le HTML reste autonome (un seul
+# fichier a transmettre, aucun lien vers les images a maintenir).
+p0   <- params$qaqc_params
+logo <- function(f) if (!is.null(f) && file.exists(f)) knitr::image_uri(f) else ""
+
+etu <- paste(sprintf('<tr><td class="prenom">%s</td><td class="nom">%s</td></tr>',
+                     p0$students$prenom, p0$students$nom), collapse = "")
+
+# ATTENTION : aucune ligne ne doit etre indentee ni vide. Markdown interprete
+# toute ligne indentee de 4 espaces comme un bloc de code : les <img> se
+# retrouvaient alors echappees dans un <pre><code> au lieu d'etre affichees.
+cat(sprintf(
+'<div class="cover">
+<div class="cover-logos">
+<img src="%s" alt="ANSD"/>
+<div class="cover-inst"><strong>%s</strong><br/>%s<br/>%s</div>
+<img src="%s" alt="ENSAE"/>
+</div>
+<div class="cover-eyebrow">%s</div>
+<div class="cover-title">%s</div>
+<div class="cover-rule"></div>
+<div class="cover-sub">%s</div>
+<div class="cover-meta">%s</div>
+<div class="students-title">Realise par</div>
+<table class="students">%s</table>
+</div>',
+  logo(p0$logo_ansd), p0$institution, p0$formation, p0$annee,
+  logo(p0$logo_ensae),
+  p0$report_eyebrow, p0$report_title, p0$report_subtitle,
+  format(Sys.time(), "Rapport genere le %d/%m/%Y a %Hh%M"),
+  etu))
+```
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE,
+                      fig.align = "center", dpi = 96)
+pacman::p_load(data.table, dplyr, knitr, kableExtra, ggplot2, scales, glue, survey)
+
+p <- params$qaqc_params
+
+# Theme graphique commun a tout le rapport
+theme_qaqc <- theme_minimal(base_size = 11) +
+  theme(plot.title    = element_text(face = "bold", size = 12),
+        plot.subtitle = element_text(colour = "grey35", size = 9),
+        panel.grid.minor = element_blank(),
+        legend.position  = "bottom")
+theme_set(theme_qaqc)
+
+COL_H  <- "#2E86AB"                      # couleur principale
+COL_2  <- c("#2E86AB", "#E4572E")        # dichotomies (ex. sexe)
+fmt_n  <- function(x) format(x, big.mark = " ", scientific = FALSE)
+
+tbl <- function(d, ...) {
+  kable(d, row.names = FALSE, format.args = list(big.mark = " "), ...) %>%
+    kable_styling(bootstrap_options = c("striped", "hover", "condensed"),
+                  full_width = FALSE, position = "left")
+}
+
+# --- Lecture ----------------------------------------------------------------
+# On lit d'abord TOUTES les colonnes pour le taux de completude, puis on ne
+# garde que les variables utiles : la table individus fait ~800 Mo.
+#
+# na.strings = c("", "NA") est INDISPENSABLE : par defaut fread lit un champ
+# texte vide comme "" et non comme NA. Les garde-fous `!is.na(v)` des controles
+# de coherence sautaient alors, comptant chaque enfant sans statut matrimonial
+# comme une incoherence (446 199 faux positifs), et les taux de NA etaient
+# massivement sous-estimes.
+NA_STR   <- c("", "NA")
+ind_full <- fread(p$input_individus, showProgress = FALSE, na.strings = NA_STR)
+df_men   <- fread(p$input_menages,   showProgress = FALSE, na.strings = NA_STR)
+
+n_col_ind <- ncol(ind_full)   # avant restriction aux variables utiles
+n_col_men <- ncol(df_men)     # avant ajout de la colonne de poids .w
+
+na_ind <- data.table(
+  Variable   = names(ind_full),
+  N_manquant = vapply(ind_full, function(x) sum(is.na(x)), integer(1)),
+  Taux_NA    = round(100 * vapply(ind_full, function(x) mean(is.na(x)), numeric(1)), 2)
+)[order(-Taux_NA)]
+
+vars_utiles <- unique(c(
+  p$id_vars_ind, p$weight_var, p$strata_var,
+  p$vars_numeric, p$vars_categ,
+  "age", "sexe", "milieu", "region", "sit_residence",
+  "alpha_au_moins_une", "statut_activite", "handicap_global",
+  "migrant_5ans", "migrant_duree_vie", "scolarisation", "niv_etudes_groupe",
+  unlist(lapply(p$indicators, `[[`, "breakdown_vars"))
+))
+vars_utiles <- intersect(vars_utiles, names(ind_full))
+df_ind <- ind_full[, ..vars_utiles]
+rm(ind_full); invisible(gc())
+
+# Colonne de poids dediee : `get(p$weight_var)` n'est pas resolvable dans les
+# expressions j optimisees de data.table (l'objet `p` n'y est pas visible).
+df_ind[, .w := as.numeric(get(p$weight_var))]
+df_men[, .w := as.numeric(get(p$weight_var))]
+
+# --- Plans de sondage --------------------------------------------------------
+des_ind <- svydesign(ids = ~1, strata = as.formula(paste0("~", p$strata_var)),
+                     weights = as.formula(paste0("~", p$weight_var)), data = df_ind)
+des_men <- svydesign(ids = ~1, strata = as.formula(paste0("~", p$strata_var)),
+                     weights = as.formula(paste0("~", p$weight_var)), data = df_men)
+
+# Estimation ponderee d'une proportion + IC 95%, globale puis par sous-groupe.
+# svyciprop (methode logit) tient compte de la stratification.
+indic_pondere <- function(des, ind, data) {
+  keep <- tryCatch(eval(parse(text = ind$denominator_filter), envir = data),
+                   error = function(e) rep(FALSE, nrow(data)))
+  keep[is.na(keep)] <- FALSE
+  y <- tryCatch(as.integer(eval(parse(text = ind$numerator_expr), envir = data)),
+                error = function(e) rep(NA_integer_, nrow(data)))
+  y[is.na(y)] <- 0L
+  des$variables$.keep <- keep
+  des$variables$.y    <- y
+  sub <- subset(des, .keep)
+
+  glob <- svyciprop(~I(.y == 1), sub, method = "logit")
+  res  <- list(global = data.frame(
+    Niveau        = "Ensemble",
+    N_pondere     = round(sum(weights(sub))),
+    N_brut        = sum(keep),
+    Taux          = round(100 * as.numeric(coef(glob)), 1),
+    IC95          = sprintf("[%.1f, %.1f]", 100 * attr(glob, "ci")[1], 100 * attr(glob, "ci")[2])
+  ), par = list())
+
+  # N pondere par groupe = simple somme des poids dans le denominateur.
+  # (Inutile de passer par svyby/svytotal : ce n'est pas une estimation, mais un total.)
+  dsub <- data[keep]
+  for (bv in intersect(ind$breakdown_vars, names(data))) {
+    r <- tryCatch(
+      svyby(~I(.y == 1), as.formula(paste0("~", bv)), sub, svyciprop,
+            vartype = "ci", method = "logit"),
+      error = function(e) NULL)
+    if (is.null(r)) next
+    np <- dsub[, .(Np = sum(.w, na.rm = TRUE)), by = c(bv)]
+    mod <- as.character(r[[1]])
+    res$par[[bv]] <- data.frame(
+      Modalite  = mod,
+      N_pondere = round(np$Np[match(mod, as.character(np[[bv]]))]),
+      Taux      = round(100 * as.numeric(r[[2]]), 1),
+      IC95      = sprintf("[%.1f, %.1f]", 100 * r$ci_l, 100 * r$ci_u)
+    )
+  }
+  res
+}
+
+statut_na <- function(x) ifelse(x == 0, "Complet",
+                        ifelse(x < 20, "< 20% — acceptable",
+                        ifelse(x <= 50, "20-50% — a surveiller", "> 50% — critique")))
+```
+
+# Vue d'ensemble des donnees
+
+```{r overview}
+tbl(data.frame(
+  Indicateur = c("Individus", "Menages", "Variables (individus)", "Variables (menages)",
+                 "Regions", "Strates de sondage", "Taille moyenne des menages",
+                 "Repartition Urbain / Rural", "Date du rapport"),
+  Valeur = c(
+    fmt_n(nrow(df_ind)), fmt_n(nrow(df_men)),
+    n_col_ind, n_col_men,
+    if ("region" %in% names(df_ind)) uniqueN(df_ind$region) else NA,
+    uniqueN(df_ind[[p$strata_var]]),
+    if ("taille_menage" %in% names(df_men)) round(mean(df_men$taille_menage, na.rm = TRUE), 1) else NA,
+    if ("milieu" %in% names(df_ind))
+      sprintf("%.1f%% Urbain / %.1f%% Rural",
+              100*mean(grepl("rbain", df_ind$milieu)), 100*mean(grepl("ural", df_ind$milieu))) else NA,
+    format(Sys.time(), "%d/%m/%Y %H:%M")
+  )
+))
+```
+
+> **Lecture des poids.** `poids_strate` varie de `r round(min(df_ind[[p$weight_var]]),2)` a `r round(max(df_ind[[p$weight_var]]),2)` et sa somme vaut `r fmt_n(round(sum(df_ind[[p$weight_var]])))`, soit l'ordre de grandeur du nombre de lignes — et non la population du Senegal (~18 M). Il s'agit donc d'un **facteur d'ajustement intra-echantillon**, pas d'un coefficient d'extrapolation. Les estimations ponderees sont par consequent tres proches des estimations brutes. Le fichier traite est un **dixieme** du RGPH5 : pour extrapoler a la population totale, il faudrait un poids de tirage supplementaire (~10), non fourni dans la base.
+
+# PARTIE I — INDIVIDUS {.tabset}
+
+## Qualite des donnees
+
+### Valeurs manquantes
+
+```{r na-ind}
+na_show <- na_ind[N_manquant > 0]
+na_show[, Statut := statut_na(Taux_NA)]
+tbl(na_show, col.names = c("Variable", "N manquant", "% manquant", "Statut")) %>%
+  row_spec(which(na_show$Taux_NA > 50),  background = "#FDECEA") %>%
+  row_spec(which(na_show$Taux_NA > 20 & na_show$Taux_NA <= 50), background = "#FFF3CD")
+```
+
+`r nrow(na_ind[N_manquant == 0])` variables sur `r nrow(na_ind)` sont completes (aucune valeur manquante).
+
+```{r na-plot, fig.width=8, fig.height=4.5}
+top <- head(na_show, 15)
+ggplot(top, aes(x = reorder(Variable, Taux_NA), y = Taux_NA)) +
+  geom_col(fill = COL_H) +
+  geom_text(aes(label = paste0(Taux_NA, "%")), hjust = -0.15, size = 3) +
+  coord_flip(clip = "off") +
+  scale_y_continuous(limits = c(0, 112), expand = c(0, 0)) +
+  labs(title = "15 variables les plus incompletes",
+       subtitle = "Un taux eleve est souvent normal : question filtre (ex. pays_5ans posee aux seuls migrants)",
+       x = NULL, y = "% de valeurs manquantes")
+```
+
+### Controles de coherence
+
+```{r coherence-ind}
+chk <- rbindlist(lapply(p$consistency_checks, function(c_) {
+  n <- tryCatch(sum(eval(parse(text = c_$condition_expr), envir = df_ind), na.rm = TRUE),
+                error = function(e) NA_integer_)
+  data.table(Regle = c_$label, N_problemes = n,
+             Taux = paste0(round(100 * n / nrow(df_ind), 3), "%"),
+             Statut = ifelse(is.na(n), "Non evalue", ifelse(n == 0, "OK", "Attention")))
+}))
+tbl(chk) %>%
+  row_spec(which(chk$Statut == "Attention"), background = "#FFF3CD") %>%
+  row_spec(which(chk$Statut == "OK"), background = "#E8F6EF")
+```
+
+## Analyse univariee
+
+### Variables numeriques
+
+```{r num-ind}
+vn <- intersect(p$vars_numeric, names(df_ind))
+stats <- rbindlist(lapply(vn, function(v) {
+  x <- as.numeric(df_ind[[v]])
+  data.table(Variable = v, N = sum(!is.na(x)),
+             Moyenne = round(mean(x, na.rm=TRUE), 2), Ecart_type = round(sd(x, na.rm=TRUE), 2),
+             Min = round(min(x, na.rm=TRUE), 1), P25 = round(quantile(x, .25, na.rm=TRUE), 1),
+             Mediane = round(median(x, na.rm=TRUE), 1), P75 = round(quantile(x, .75, na.rm=TRUE), 1),
+             Max = round(max(x, na.rm=TRUE), 1), NA_n = sum(is.na(x)))
+}))
+tbl(stats)
+```
+
+```{r num-hist, fig.width=8, fig.height=3, results='asis'}
+for (v in vn) {
+  cat("\n\n#### ", v, "\n\n")
+  x <- as.numeric(df_ind[[v]]); x <- x[!is.na(x)]
+  g <- ggplot(data.frame(x = x), aes(x)) +
+    geom_histogram(bins = min(60, max(10, uniqueN(x))), fill = COL_H, colour = "white", linewidth = .1) +
+    scale_y_continuous(labels = label_number(big.mark = " ")) +
+    labs(title = glue("Distribution de {v}"), x = v, y = "Effectif")
+  print(g)
+  cat("\n")
+}
+```
+
+### Variables categorielles
+
+```{r cat-ind, fig.width=8, fig.height=3.6, results='asis'}
+for (v in intersect(p$vars_categ, names(df_ind))) {
+  cat("\n\n#### ", v, "\n\n")
+  t <- df_ind[, .N, by = c(v)][order(-N)]
+  setnames(t, c("Modalite", "Effectif"))
+  t[, Modalite := ifelse(is.na(Modalite), "(NA)", as.character(Modalite))]
+  t[, Proportion := paste0(round(100 * Effectif / sum(Effectif), 1), "%")]
+  print(tbl(t))
+  if (nrow(t) <= 25) {
+    g <- ggplot(t, aes(x = reorder(Modalite, Effectif), y = Effectif)) +
+      geom_col(fill = COL_H) + coord_flip() +
+      scale_y_continuous(labels = label_number(big.mark = " ")) +
+      labs(title = glue("Repartition de {v}"), x = NULL, y = "Effectif")
+    print(g)
+  }
+  cat("\n")
+}
+```
+
+## Indicateurs cles (ponderes)
+
+Chaque taux est estime avec `svyciprop()` (methode logit), qui tient compte de la **stratification** et de la **ponderation**. `N pondere` est la somme des poids du denominateur.
+
+```{r indic-ind, results='asis'}
+for (ind in p$indicators) {
+  cat("\n\n### ", ind$label, "\n\n")
+  r <- indic_pondere(des_ind, ind, df_ind)
+  cat(glue("**Estimation globale : {r$global$Taux}%** — IC95 {r$global$IC95} ",
+           "(N brut = {fmt_n(r$global$N_brut)})\n\n"))
+  print(tbl(r$global, col.names = c("Niveau","N pondere","N brut","Taux (%)","IC 95%")))
+  for (bv in names(r$par)) {
+    cat(glue("\n\n**Par {bv} :**\n\n"))
+    print(tbl(r$par[[bv]], col.names = c(bv, "N pondere", "Taux (%)", "IC 95%")))
+    d <- r$par[[bv]]
+    if (nrow(d) <= 20) {
+      d$lo <- as.numeric(sub("\\[([0-9.]+),.*", "\\1", d$IC95))
+      d$hi <- as.numeric(sub(".*, ([0-9.]+)\\]", "\\1", d$IC95))
+      g <- ggplot(d, aes(x = reorder(Modalite, Taux), y = Taux)) +
+        geom_col(fill = COL_H, width = .65) +
+        geom_errorbar(aes(ymin = lo, ymax = hi), width = .18, colour = "grey25") +
+        coord_flip() +
+        labs(title = glue("{ind$label}"), subtitle = glue("par {bv} — barres = IC 95%"),
+             x = NULL, y = "Taux (%)")
+      print(g)
+    }
+    cat("\n")
+  }
+}
+```
+
+## Analyse bivariee
+
+### Pyramide des ages
+
+```{r pyramide, fig.width=8, fig.height=6}
+pyr <- df_ind[!is.na(age) & !is.na(sexe)][
+  , grp := cut(age, breaks = c(seq(0, 95, 5), Inf), right = FALSE,
+               labels = c(paste0(seq(0,90,5), "-", seq(4,94,5)), "95+"))][
+  , .(n = sum(.w)), by = .(grp, sexe)]
+pyr[, n_plot := ifelse(grepl("asculin", sexe), -n, n)]
+
+ggplot(pyr, aes(x = grp, y = n_plot, fill = sexe)) +
+  geom_col(width = .9) + coord_flip() +
+  scale_y_continuous(labels = function(x) fmt_n(abs(round(x)))) +
+  scale_fill_manual(values = c("Féminin" = COL_2[2], "Masculin" = COL_2[1])) +
+  labs(title = "Pyramide des ages ponderee",
+       subtitle = "Base large a la base : population tres jeune (age median = 19 ans)",
+       x = "Groupe d'ages", y = "Effectif pondere", fill = NULL)
+```
+
+### Niveau d'education par sexe et milieu
+
+```{r educ-bivar, fig.width=8, fig.height=4}
+if (all(c("niv_etudes_groupe","sexe","milieu") %in% names(df_ind))) {
+  d <- df_ind[!is.na(niv_etudes_groupe) & age >= 15,
+              .(moy = weighted.mean(niv_etudes_groupe, .w, na.rm = TRUE)),
+              by = .(sexe, milieu)]
+  ggplot(d, aes(x = milieu, y = moy, fill = sexe)) +
+    geom_col(position = position_dodge(.8), width = .7) +
+    geom_text(aes(label = round(moy, 2)), position = position_dodge(.8), vjust = -.4, size = 3) +
+    scale_fill_manual(values = c("Féminin" = COL_2[2], "Masculin" = COL_2[1])) +
+    labs(title = "Niveau d'etudes moyen (15 ans et plus)",
+         subtitle = "Echelle ANSD 0-5 — pondere", x = NULL, y = "Niveau moyen", fill = NULL)
+}
+```
+
+### Statut d'activite par groupe d'ages
+
+```{r activ-bivar, fig.width=8, fig.height=4}
+if (all(c("statut_activite","age") %in% names(df_ind))) {
+  d <- df_ind[!is.na(statut_activite) & age >= 15 & age <= 64][
+    , grp := cut(age, breaks = c(15,25,35,45,55,65), right = FALSE,
+                 labels = c("15-24","25-34","35-44","45-54","55-64"))][
+    , .(n = sum(.w)), by = .(grp, statut_activite)][
+    , pct := 100 * n / sum(n), by = grp]
+  ggplot(d[!is.na(grp)], aes(x = grp, y = pct, fill = statut_activite)) +
+    geom_col(width = .75) +
+    scale_fill_manual(values = c("Occupe" = "#2E86AB", "Chomeur" = "#E4572E", "Inactif" = "#B8B8B8")) +
+    labs(title = "Statut d'activite par groupe d'ages (15-64 ans)",
+         subtitle = "Repartition ponderee en %", x = NULL, y = "%", fill = NULL)
+}
+```
+
+### Prevalence du handicap par groupe d'ages et sexe
+
+```{r handi-bivar, fig.width=8, fig.height=4}
+if (all(c("handicap_global","age","sexe") %in% names(df_ind))) {
+  d <- df_ind[!is.na(handicap_global) & !is.na(age)][
+    , grp := cut(age, breaks = c(0,15,30,45,60,75,Inf), right = FALSE,
+                 labels = c("0-14","15-29","30-44","45-59","60-74","75+"))][
+    , .(taux = 100 * weighted.mean(handicap_global, .w)), by = .(grp, sexe)]
+  ggplot(d[!is.na(grp)], aes(x = grp, y = taux, colour = sexe, group = sexe)) +
+    geom_line(linewidth = 1) + geom_point(size = 2) +
+    scale_colour_manual(values = c("Féminin" = COL_2[2], "Masculin" = COL_2[1])) +
+    labs(title = "Prevalence du handicap par age et sexe",
+         subtitle = "Washington Group, difficulte >= 2 — ponderee",
+         x = "Groupe d'ages", y = "Prevalence (%)", colour = NULL)
+}
+```
+
+### Alphabetisation par region et milieu
+
+```{r alpha-bivar, fig.width=8, fig.height=5}
+if (all(c("alpha_au_moins_une","region","milieu") %in% names(df_ind))) {
+  d <- df_ind[age >= 15 & !is.na(region)][
+    , .(taux = 100 * weighted.mean(alpha_au_moins_une, .w, na.rm = TRUE)),
+      by = .(region, milieu)]
+  ggplot(d, aes(x = reorder(region, taux), y = taux, fill = milieu)) +
+    geom_col(position = position_dodge(.8), width = .7) + coord_flip() +
+    scale_fill_manual(values = COL_2) +
+    labs(title = "Taux d'alphabetisation par region et milieu (15 ans et plus)",
+         subtitle = "Pondere", x = NULL, y = "Taux (%)", fill = NULL)
+}
+```
+
+# PARTIE II — MENAGES {.tabset}
+
+## Qualite des donnees
+
+### Valeurs manquantes
+
+```{r na-men}
+cols_men <- setdiff(names(df_men), ".w")   # .w est une colonne technique interne
+na_men <- data.table(
+  Variable   = cols_men,
+  N_manquant = vapply(df_men[, ..cols_men], function(x) sum(is.na(x)), integer(1)),
+  Taux_NA    = round(100 * vapply(df_men[, ..cols_men], function(x) mean(is.na(x)), numeric(1)), 2)
+)[order(-Taux_NA)]
+na_men[, Statut := statut_na(Taux_NA)]
+tbl(na_men, col.names = c("Variable", "N manquant", "% manquant", "Statut")) %>%
+  row_spec(which(na_men$Taux_NA > 50), background = "#FDECEA") %>%
+  row_spec(which(na_men$Taux_NA > 20 & na_men$Taux_NA <= 50), background = "#FFF3CD")
+```
+
+### Controles de coherence du menage
+
+```{r coherence-men}
+chk_m <- rbindlist(lapply(p$consistency_checks_men, function(c_) {
+  n <- tryCatch(sum(eval(parse(text = c_$condition_expr), envir = df_men), na.rm = TRUE),
+                error = function(e) NA_integer_)
+  data.table(Regle = c_$label, N_problemes = n,
+             Taux = paste0(round(100 * n / nrow(df_men), 3), "%"),
+             Statut = ifelse(is.na(n), "Non evalue", ifelse(n == 0, "OK", "Attention")))
+}))
+tbl(chk_m) %>%
+  row_spec(which(chk_m$Statut == "Attention"), background = "#FFF3CD") %>%
+  row_spec(which(chk_m$Statut == "OK"), background = "#E8F6EF")
+```
+
+```{r ecart-taille, fig.width=8, fig.height=3.6}
+if (all(c("taille_menage","taille_menage_declaree") %in% names(df_men))) {
+  df_men[, ecart := taille_menage - taille_menage_declaree]
+  e <- df_men[, .N, by = ecart][order(ecart)][abs(ecart) <= 6]
+  ggplot(e, aes(x = factor(ecart), y = N)) +
+    geom_col(fill = ifelse(e$ecart == 0, "#2E86AB", "#E4572E")) +
+    scale_y_continuous(labels = label_number(big.mark = " ")) +
+    labs(title = "Ecart entre taille recalculee et taille declaree par l'ANSD",
+         subtitle = glue("{fmt_n(df_men[ecart != 0, .N])} menages en ecart ",
+                         "({round(100*df_men[ecart!=0,.N]/nrow(df_men),1)}%) — ",
+                         "un ecart positif signifie que l'on compte plus de personnes que l'ANSD"),
+         x = "Ecart (recalcule - declare)", y = "Nombre de menages")
+}
+```
+
+## Analyse univariee
+
+### Variables numeriques
+
+```{r num-men}
+vnm <- intersect(p$vars_numeric_men, names(df_men))
+tbl(rbindlist(lapply(vnm, function(v) {
+  x <- as.numeric(df_men[[v]])
+  data.table(Variable = v, N = sum(!is.na(x)),
+             Moyenne = round(mean(x, na.rm=TRUE), 2), Ecart_type = round(sd(x, na.rm=TRUE), 2),
+             Min = round(min(x, na.rm=TRUE), 1), Mediane = round(median(x, na.rm=TRUE), 1),
+             P75 = round(quantile(x, .75, na.rm=TRUE), 1), Max = round(max(x, na.rm=TRUE), 1),
+             NA_n = sum(is.na(x)))
+})))
+```
+
+```{r taille-hist, fig.width=8, fig.height=3.4}
+ggplot(df_men[taille_menage <= 30], aes(taille_menage)) +
+  geom_histogram(binwidth = 1, fill = COL_H, colour = "white", linewidth = .2) +
+  scale_y_continuous(labels = label_number(big.mark = " ")) +
+  labs(title = "Distribution de la taille des menages",
+       subtitle = glue("Moyenne = {round(mean(df_men$taille_menage, na.rm=TRUE),1)} personnes ",
+                       "— affichage tronque a 30"),
+       x = "Nombre de personnes", y = "Nombre de menages")
+```
+
+### Variables categorielles
+
+```{r cat-men, fig.width=8, fig.height=3.4, results='asis'}
+for (v in intersect(p$vars_categ_men, names(df_men))) {
+  cat("\n\n#### ", v, "\n\n")
+  t <- df_men[, .N, by = c(v)][order(-N)]
+  setnames(t, c("Modalite", "Effectif"))
+  t[, Modalite := ifelse(is.na(Modalite), "(NA)", as.character(Modalite))]
+  t[, Proportion := paste0(round(100 * Effectif / sum(Effectif), 1), "%")]
+  print(tbl(t))
+  if (nrow(t) <= 25) {
+    print(ggplot(t, aes(x = reorder(Modalite, Effectif), y = Effectif)) +
+            geom_col(fill = COL_H) + coord_flip() +
+            scale_y_continuous(labels = label_number(big.mark = " ")) +
+            labs(title = glue("Repartition de {v}"), x = NULL, y = "Nombre de menages"))
+  }
+  cat("\n")
+}
+```
+
+## Indicateurs cles (ponderes)
+
+```{r indic-men, results='asis'}
+for (ind in p$indicators_men) {
+  cat("\n\n### ", ind$label, "\n\n")
+  r <- indic_pondere(des_men, ind, df_men)
+  cat(glue("**Estimation globale : {r$global$Taux}%** — IC95 {r$global$IC95} ",
+           "(N brut = {fmt_n(r$global$N_brut)})\n\n"))
+  print(tbl(r$global, col.names = c("Niveau","N pondere","N brut","Taux (%)","IC 95%")))
+  for (bv in names(r$par)) {
+    cat(glue("\n\n**Par {bv} :**\n\n"))
+    print(tbl(r$par[[bv]], col.names = c(bv, "N pondere", "Taux (%)", "IC 95%")))
+  }
+  cat("\n")
+}
+```
+
+## Analyse bivariee
+
+### Taille du menage par region
+
+```{r taille-region, fig.width=8, fig.height=5}
+ggplot(df_men[taille_menage <= 25 & !is.na(region)],
+       aes(x = reorder(region, taille_menage, FUN = median), y = taille_menage)) +
+  geom_boxplot(fill = "#D6E9F5", colour = "#2E86AB", outlier.size = .3, outlier.alpha = .2) +
+  coord_flip() +
+  labs(title = "Distribution de la taille des menages par region",
+       subtitle = "Affichage tronque a 25 personnes", x = NULL, y = "Taille du menage")
+```
+
+### Typologie du menage par milieu
+
+```{r typo-milieu, fig.width=8, fig.height=4}
+if (all(c("typologie_menage","milieu") %in% names(df_men))) {
+  d <- df_men[!is.na(typologie_menage), .(n = sum(.w)), by = .(typologie_menage, milieu)][
+    , pct := 100 * n / sum(n), by = milieu]
+  ggplot(d, aes(x = milieu, y = pct, fill = typologie_menage)) +
+    geom_col(width = .7) +
+    scale_fill_brewer(palette = "Blues", direction = -1) +
+    labs(title = "Typologie des menages par milieu de residence",
+         subtitle = "Repartition ponderee en %", x = NULL, y = "%", fill = NULL)
+}
+```
+
+### Profil du chef de menage
+
+```{r cm-profil, fig.width=8, fig.height=4}
+if (all(c("age_cm","sexe_cm") %in% names(df_men))) {
+  d <- df_men[!is.na(age_cm) & !is.na(sexe_cm)]
+  ggplot(d, aes(x = age_cm, fill = as.character(sexe_cm))) +
+    geom_histogram(binwidth = 2, position = "identity", alpha = .6, colour = NA) +
+    scale_y_continuous(labels = label_number(big.mark = " ")) +
+    scale_fill_manual(values = COL_2) +
+    labs(title = "Age du chef de menage selon le sexe",
+         subtitle = glue("Age moyen = {round(mean(d$age_cm),1)} ans ; ",
+                         "{round(100*mean(df_men$cm_femme, na.rm=TRUE),1)}% des menages sont diriges par une femme"),
+         x = "Age du chef de menage", y = "Nombre de menages", fill = "Sexe du CM")
+}
+```
+
+### Ratio de dependance par milieu et sexe du CM
+
+```{r ratio-dep, fig.width=8, fig.height=4}
+if (all(c("ratio_dependance","milieu","cm_femme") %in% names(df_men))) {
+  d <- df_men[is.finite(ratio_dependance) & ratio_dependance <= 10]
+  d[, cm := ifelse(cm_femme == 1, "CM femme", "CM homme")]
+  ggplot(d, aes(x = milieu, y = ratio_dependance, fill = cm)) +
+    geom_boxplot(outlier.size = .2, outlier.alpha = .15) +
+    scale_fill_manual(values = COL_2) +
+    labs(title = "Ratio de dependance par milieu et sexe du chef de menage",
+         subtitle = "(moins de 15 ans + 65 ans et plus) / population d'age actif — tronque a 10",
+         x = NULL, y = "Ratio de dependance", fill = NULL)
+}
+```
+
+# Poids de sondage
+
+```{r poids}
+w <- df_ind[[p$weight_var]]
+tbl(data.frame(
+  Statistique = c("Min", "P25", "Mediane", "Moyenne", "P75", "Max",
+                  "CV (ecart-type / moyenne)", "Somme des poids", "N poids <= 0", "Nb de strates"),
+  Valeur = c(round(min(w),2), round(quantile(w,.25),2), round(median(w),2), round(mean(w),3),
+             round(quantile(w,.75),2), round(max(w),2), round(sd(w)/mean(w),3),
+             fmt_n(round(sum(w))), sum(w <= 0), uniqueN(df_ind[[p$strata_var]]))
+))
+```
+
+```{r poids-plot, fig.width=8, fig.height=3.4}
+ggplot(data.frame(w = w), aes(w)) +
+  geom_histogram(bins = 50, fill = COL_H, colour = "white", linewidth = .1) +
+  scale_y_continuous(labels = label_number(big.mark = " ")) +
+  labs(title = "Distribution des poids de sondage",
+       subtitle = "Poids concentres autour de 1 : facteur d'ajustement, non d'extrapolation",
+       x = "poids_strate", y = "Effectif")
+```
+
+```{r poids-strate, fig.width=8, fig.height=3.4}
+ds <- df_ind[, .(n = .N, poids_moyen = round(mean(.w), 3)), by = c(p$strata_var)][order(get(p$strata_var))]
+tbl(ds, col.names = c("Strate", "N individus", "Poids moyen"))
+```
+
+# Informations de session
+
+```{r session}
+tbl(data.frame(
+  Element = c("Version de R", "Rapport genere le", "Fichier individus", "Fichier menages",
+              "Lignes (individus)", "Lignes (menages)"),
+  Valeur = c(R.version.string, format(Sys.time(), "%Y-%m-%d %H:%M"),
+             basename(p$input_individus), basename(p$input_menages),
+             fmt_n(nrow(df_ind)), fmt_n(nrow(df_men)))
+))
+```
