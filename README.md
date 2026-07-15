@@ -1,7 +1,7 @@
-# Pipeline RGPH5 Sénégal — Projet ISE3
+# Pipeline RGPH5 Sénégal - Projet ISE3
 
 Pipeline **R clair, reproductible et scalable** qui extrait (depuis `data/`),
-traite et stocke deux **tables consolidées** — **individus** et **ménages** —
+traite et stocke deux **tables consolidées** (**individus** et **ménages**)
 accompagnées d'un **rapport QAQC**.
 
 Ce dossier est la **version fusionnée et cohérente** du projet :
@@ -16,7 +16,7 @@ Ce dossier est la **version fusionnée et cohérente** du projet :
 |---|---|---|
 | **A** | Personne 1 | Démographiques · Géographiques · Éducation |
 | **B** | Personne 2 | **Emploi · Handicap · Migration** |
-| **C** | — | Ménage (taille, type, profil du chef de ménage) |
+| **C** | - | Ménage (taille, type, profil du chef de ménage) |
 
 ## Structure du projet
 
@@ -75,13 +75,13 @@ UTILISER_DRIVE   <- TRUE   # FALSE = exiger un fichier local
 DRIVE_FOLDER_URL <- "https://drive.google.com/drive/folders/1lBi..."
 ```
 
-> ⚠️ Le téléchargement nécessite le package **`googledrive`** (chargé à la demande)
+> Le téléchargement nécessite le package **`googledrive`** (chargé à la demande)
 > et **~700 Mo d'espace disque libre**, plus ~3 Go pour les fichiers
 > intermédiaires du pipeline.
 
 ## Ordre d'exécution
 
-### Option 1 — Pipeline complet
+### Option 1: Pipeline complet
 ```r
 source("cleansurvey/run_all.R")
 ```
@@ -115,7 +115,7 @@ RGPH_N_TEST=80000 Rscript cleansurvey/1_data_exploration/2_select_and_label/1_ap
 
 ---
 
-## MODULE B — Emploi / Handicap / Migration
+## MODULE B Emploi / Handicap / Migration
 
 Variables dérivées par `2_derive_modules.R` (fonctions dans `utils_modules.R`) :
 
@@ -135,26 +135,26 @@ Variables dérivées par `2_derive_modules.R` (fonctions dans `utils_modules.R`)
 - `migrant_duree_vie`, `migrant_5ans`, `migrant_1an`
 - `migrant_type` : Interne / Internationale / Non-migrant
 
-> ⚠️ **Point de traitement clé** : les variables de résidence antérieure valent
+> **Point de traitement clé** : les variables de résidence antérieure valent
 > `"Notappl"` quand la personne **n'a pas changé de lieu**. Sans ce traitement,
 > le taux de migration durée de vie atteindrait **100 %**.
 
 ---
 
-## MODULE C — Ménage
+## MODULE C Ménage
 
 Construit par `build_table_menages()` (`utils_menage.R`) :
 - **résolution des incohérences de chef de ménage** : CM absent → l'individu le
   plus âgé est promu ; CM multiples → seul le plus âgé conserve le statut ;
 - **exclusion des ménages collectifs** (casernes, internats, daaras…), où la
-  notion de CM n'a pas de sens — paramétrable via `GARDER_MENAGES_COLLECTIFS` ;
+  notion de CM n'a pas de sens paramétrable via `GARDER_MENAGES_COLLECTIFS` ;
 - **typologie** : Monopersonnel / Nucléaire / Étendu-Complexe / Avec personnes
   sans lien ;
 - **taille recalculée** confrontée à la taille déclarée ;
 - **profil du CM** (âge, sexe, niveau d'études, situation matrimoniale, statut
   d'emploi, **secteur ISIC Rev. 4**) extrait de sa propre ligne individuelle ;
 - **imputation au niveau ménage** (mode par milieu, médiane d'âge par
-  milieu × sexe) — et non sur la population entière.
+  milieu × sexe); et non sur la population entière.
 
 ---
 
@@ -165,7 +165,7 @@ Construit par `build_table_menages()` (`utils_menage.R`) :
   l'occupation). Pour lever l'ambiguïté, le module B dérive `statut_activite`
   (Occupé/Chômeur/Inactif), désormais utilisé par le QAQC.
 - **Poids de sondage** : `strate` et `poids_strate` sont conservés dans
-  `table_individus` — ils sont indispensables pour pondérer les estimations
+  `table_individus`; ils sont indispensables pour pondérer les estimations
   (le rapport QAQC les exige).
 - **Colonnes constantes** : `drop_vars()` supprime automatiquement les colonnes
   sans variance. Sur un sous-échantillon d'une seule région, `region`/`milieu`
